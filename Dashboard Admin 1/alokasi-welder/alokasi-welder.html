@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f4f6fb" name="theme-color"/>
+  <title>Penugasan Welder | Kaffah Welding</title>
+  <link href="../assets/css/global.css" rel="stylesheet"/>
+  <link href="alokasi-welder.css" rel="stylesheet"/>
+</head>
+
+<body data-page="alokasi-welder">
+<div class="app-shell">
+
+  <aside aria-label="Navigasi utama" class="sidebar">
+    <a aria-label="Kaffah Welding Dashboard" class="brand" href="../dashboard/dashboard.html">
+      <img alt="Kaffah Welding" src="../assets/logo.png"/>
+    </a>
+
+    <div class="nav-label">MENU UTAMA</div>
+
+    <nav class="main-nav">
+      <a class="nav-link" href="../dashboard/dashboard.html">
+        <span class="nav-icon">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1.15"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.15"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.15"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.15"/>
+          </svg>
+        </span>
+        <span>Dashboard</span>
+      </a>
+
+      <a class="nav-link" href="../progres-proyek/progres-proyek.html">
+        <span class="nav-icon">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 20.5V14h4.3v6.5M9.8 20.5V10h4.3v10.5M16.5 20.5V5h4.3v15.5"/>
+            <path d="m3 9 6.1-3.8 4.1 1.1L21 2.8"/>
+          </svg>
+        </span>
+        <span>Progres Proyek</span>
+      </a>
+
+      <a class="nav-link active" href="../alokasi-welder/alokasi-welder.html">
+        <span class="nav-icon">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/>
+            <circle cx="9.5" cy="7" r="4"/>
+            <path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </span>
+        <span>Alokasi Welder &amp; Tag</span>
+      </a>
+
+      <a class="nav-link" href="../qc-inspeksi/qc-inspeksi.html">
+        <span class="nav-icon">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+            <path d="m8.7 12.2 2.2 2.2 4.5-4.7"/>
+          </svg>
+        </span>
+        <span>QC &amp; Inspeksi</span>
+      </a>
+
+      <a class="nav-link" href="../rab-keuangan/rab-keuangan.html">
+        <span class="nav-icon">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="3" y="4.5" width="18" height="15" rx="1.8"/>
+            <path d="M3 8.5h18"/>
+            <path d="M15.1 13.2h5.2v4h-5.2a2 2 0 0 1 0-4Z"/>
+            <path d="M7 6.4h.01"/>
+          </svg>
+        </span>
+        <span>RAB &amp; Keuangan</span>
+      </a>
+
+      <a class="nav-link" href="../arsip-laporan/arsip-laporan.html">
+        <span class="nav-icon">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/>
+            <path d="M14 2.5v6h6M8 13h8M8 17h8"/>
+          </svg>
+        </span>
+        <span>Arsip &amp; Laporan</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-spacer"></div>
+
+    <a class="sidebar-user" href="../pengaturan-akun/pengaturan-akun.html">
+      <span class="user-photo">
+        <img alt="" src="../assets/avatar.jpg"/>
+      </span>
+      <span>
+        <span class="user-name">Budi Santoso</span>
+        <span class="user-role">Manajer Proyek</span>
+      </span>
+      <span class="user-caret" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </span>
+    </a>
+
+    <a href="../../kaffah-auth/auth.html" class="logout-button">
+      <span aria-hidden="true" class="logout-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M10 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21H10"/>
+          <path d="M13 8l5 4-5 4M18 12H8"/>
+        </svg>
+      </span>
+      Logout
+    </a>
+  </aside>
+
+  <div class="mobile-backdrop"></div>
+
+  <div class="main-area">
+    <header class="topbar">
+      <button aria-label="Buka menu" class="icon-button" data-menu-toggle="" type="button">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <div class="top-actions">
+        <div class="notification-area">
+          <button aria-controls="notificationPopover" aria-expanded="false"
+            aria-label="Buka notifikasi"
+            class="icon-button notification-link"
+            data-notification-toggle="" type="button">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>
+            </svg>
+            <span class="notification-dot"></span>
+          </button>
+
+          <section aria-label="Notifikasi terbaru"
+            class="notification-popover"
+            data-notification-popover=""
+            hidden="" id="notificationPopover">
+
+            <div class="notification-popover-head">
+              <h2>Notifikasi</h2>
+              <span class="notification-unread-count">3 baru</span>
+            </div>
+
+            <p class="notification-date">HARI INI &middot; 21 NOVEMBER 2026</p>
+
+            <a class="notification-preview preview-orange" href="../qc-inspeksi/qc-inspeksi.html">
+              <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 21 19H3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+              <span>
+                <b>Hasil QC perlu perbaikan</b>
+                <small>Rangka Kanopi Baja WF 150 memerlukan tindak lanjut pada hasil pemeriksaan las.</small>
+                <em>09.42 &middot; QC &amp; Inspeksi</em>
+              </span>
+            </a>
+
+            <a class="notification-preview preview-blue" href="../progres-proyek/progres-proyek.html">
+              <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></span>
+              <span>
+                <b>Progres proyek diperbarui</b>
+                <small>Pagar Besi Hollow 4x4 Minimalis berubah dari 75% menjadi 92%.</small>
+                <em>09.15 &middot; Progres Proyek</em>
+              </span>
+            </a>
+
+            <a class="notification-preview" href="../alokasi-welder/alokasi-welder.html">
+              <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+              <span>
+                <b>Penugasan tim berhasil dibuat</b>
+                <small>Tim A ditugaskan untuk proyek Railing Tangga Spiral Stainless.</small>
+                <em>08.40 &middot; Alokasi Welder &amp; Tag</em>
+              </span>
+            </a>
+
+            <p class="notification-date yesterday">KEMARIN</p>
+
+            <a class="notification-preview compact-preview" href="../rab-keuangan/rab-keuangan.html">
+              <span class="preview-icon preview-green"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+              <span>
+                <b>Pembayaran DP telah dicatat</b>
+                <em>15.30 &middot; RAB &amp; Keuangan</em>
+              </span>
+            </a>
+
+            <a class="notification-view-all" href="../notifikasi/notifikasi.html">
+              Lihat Semua Notifikasi
+            </a>
+          </section>
+        </div>
+
+        <a aria-label="Buka Pengaturan Akun" class="top-avatar" href="../pengaturan-akun/pengaturan-akun.html">B</a>
+      </div>
+    </header>
+
+    <main class="page-content">
+
+      <div class="page-heading">
+        <div>
+          <h1>Penugasan Welder</h1>
+          <p>Atur siapa yang mengerjakan proyek, dalam tim apa, dan pada jadwal kapan.</p>
+        </div>
+
+        <div class="page-actions">
+          <div class="search-wrap">
+            <span class="search-mark">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-4-4"></path>
+              </svg>
+            </span>
+            <input class="searchbox" data-search="#welderRows"
+              type="text" placeholder="Cari welder..."/>
+          </div>
+
+          <select class="searchbox">
+            <option>Semua Tim</option>
+            <option>Tim A</option>
+            <option>Tim B</option>
+            <option>Tim C</option>
+          </select>
+
+          <button class="btn btn-primary" data-open-dialog="assignDialog">
+            <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Buat Penugasan
+          </button>
+        </div>
+      </div>
+
+      <section class="card allocation-controls">
+        <div class="tabs" data-tab-group="">
+          <button class="tab active" data-tab="all">Semua (16)</button>
+          <button class="tab" data-tab="assigned">Ditugaskan (10)</button>
+          <button class="tab" data-tab="available">Tersedia (6)</button>
+          <button class="tab" data-tab="inactive">Tidak Aktif (2)</button>
+          <span class="subtext">Jadwal: 23&ndash;28 November 2026</span>
+          <span class="sort-text">Urutkan: Nama A&ndash;Z</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="card-title">Daftar Alokasi Welder</h2>
+            <p class="subtext">Penempatan tenaga kerja pada proyek aktif dan jadwal berikutnya.</p>
+          </div>
+          <button class="btn btn-small" id="advancedFilter">&xdtri; Filter Lanjutan</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Welder</th>
+                <th>Keahlian / Tag</th>
+                <th>Tim</th>
+                <th>Proyek</th>
+                <th>Jadwal</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+
+            <tbody id="welderRows">
+              <tr data-search-item="" data-state="assigned">
+                <td>
+                  <div class="person-cell">
+                    <span class="person-initial">AR</span>
+                    <div><b>Arif Rahman</b><small>WLD-001</small></div>
+                  </div>
+                </td>
+                <td><span class="tag">SMAW 3G</span> <span class="tag">FCAW</span></td>
+                <td><b>Tim A</b></td>
+                <td><b>Pagar Besi Hollow 4x4</b><small>PT. Indah Jaya</small></td>
+                <td><b>23&ndash;30 Nov 2026</b><small>Shift Pagi</small></td>
+                <td><span class="badge badge-orange">Ditugaskan</span></td>
+                <td><button class="text-action" data-welder="Arif Rahman">Detail</button></td>
+              </tr>
+
+              <tr data-search-item="" data-state="assigned">
+                <td>
+                  <div class="person-cell">
+                    <span class="person-initial tint-two">DS</span>
+                    <div><b>Dimas Saputra</b><small>WLD-002</small></div>
+                  </div>
+                </td>
+                <td><span class="tag">GTAW 6G</span> <span class="tag">SMAW</span></td>
+                <td><b>Tim B</b></td>
+                <td><b>Rangka Kanopi Baja WF</b><small>CV. Maju Bersama</small></td>
+                <td><b>23 Nov&ndash;5 Des 2026</b><small>Shift Pagi</small></td>
+                <td><span class="badge badge-orange">Ditugaskan</span></td>
+                <td><button class="text-action" data-welder="Dimas Saputra">Detail</button></td>
+              </tr>
+
+              <tr data-search-item="" data-state="assigned">
+                <td>
+                  <div class="person-cell">
+                    <span class="person-initial">RF</span>
+                    <div><b>Rizky Firmansyah</b><small>WLD-003</small></div>
+                  </div>
+                </td>
+                <td><span class="tag">FCAW</span> <span class="tag">SMAW 4G</span></td>
+                <td><b>Tim C</b></td>
+                <td><b>Tangki Tekan Pressure Vessel</b><small>PT. Tirta Abadi</small></td>
+                <td><b>1&ndash;12 Des 2026</b><small>Shift Siang</small></td>
+                <td><span class="badge badge-blue">Dijadwalkan</span></td>
+                <td><button class="text-action" data-welder="Rizky Firmansyah">Detail</button></td>
+              </tr>
+
+              <tr data-search-item="" data-state="available">
+                <td>
+                  <div class="person-cell">
+                    <span class="person-initial tint-green">BS</span>
+                    <div><b>Bima Santoso</b><small>WLD-004</small></div>
+                  </div>
+                </td>
+                <td><span class="tag">SMAW 3G</span> <span class="tag">MIG</span></td>
+                <td>&mdash;</td>
+                <td><span class="muted">Belum dialokasikan</span><small>Menunggu penugasan</small></td>
+                <td><b>Fleksibel</b><small>Siap mulai</small></td>
+                <td><span class="badge badge-green">Tersedia</span></td>
+                <td><button class="text-action" data-welder="Bima Santoso">Alokasikan</button></td>
+              </tr>
+
+              <tr data-search-item="" data-state="assigned">
+                <td>
+                  <div class="person-cell">
+                    <span class="person-initial tint-pink">FN</span>
+                    <div><b>Fajar Nugraha</b><small>WLD-005</small></div>
+                  </div>
+                </td>
+                <td><span class="tag">GTAW 6G</span> <span class="tag">TIG</span></td>
+                <td><b>Tim A</b></td>
+                <td><b>Pagar Besi Hollow 4x4</b><small>PT. Indah Jaya</small></td>
+                <td><b>23&ndash;30 Nov 2026</b><small>Shift Pagi</small></td>
+                <td><span class="badge badge-orange">Ditugaskan</span></td>
+                <td><button class="text-action" data-welder="Fajar Nugraha">Detail</button></td>
+              </tr>
+
+              <tr data-search-item="" data-state="available">
+                <td>
+                  <div class="person-cell">
+                    <span class="person-initial tint-yellow">YP</span>
+                    <div><b>Yuda Pratama</b><small>WLD-006</small></div>
+                  </div>
+                </td>
+                <td><span class="tag">SMAW 2G</span> <span class="tag">FCAW</span></td>
+                <td>&mdash;</td>
+                <td><span class="muted">Belum dialokasikan</span><small>Menunggu penugasan</small></td>
+                <td><b>Fleksibel</b><small>Siap mulai</small></td>
+                <td><span class="badge badge-green">Tersedia</span></td>
+                <td><button class="text-action" data-welder="Yuda Pratama">Alokasikan</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card schedule-card">
+        <div class="section-head">
+          <div>
+            <h2 class="card-title">Matriks Jadwal Tim</h2>
+            <p class="subtext">Rencana penempatan tenaga kerja untuk minggu 23&ndash;28 November 2026.</p>
+          </div>
+          <button class="btn btn-small">Minggu ini &nbsp;<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Tim</th>
+                <th>Sen 23</th>
+                <th>Sel 24</th>
+                <th>Rab 25</th>
+                <th>Kam 26</th>
+                <th>Jum 27</th>
+                <th>Sab 28</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Tim A</th>
+                <td><span class="schedule-tag">Pagar Hollow</span></td>
+                <td></td>
+                <td><span class="schedule-tag">Pagar Hollow</span></td>
+                <td><span class="schedule-tag blue">Inspeksi akhir</span></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <th>Tim B</th>
+                <td></td>
+                <td><span class="schedule-tag blue">Rangka Kanopi</span></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <th>Tim C</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td><span class="schedule-tag green">Persiapan Vessel</span></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <dialog class="assign-modal" id="assignDialog">
+        <div class="modal-head">
+          <div class="modal-title-row">
+            <span class="modal-title-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4.5h6a1.5 1.5 0 0 0-3-1.5 1.5 1.5 0 0 0-3 1.5ZM8 11h8M8 15h8"/></svg></span>
+            <div>
+              <h2>Buat Penugasan Welder</h2>
+              <p class="subtext">Tentukan proyek, tim, anggota welder, dan jadwal kerja.</p>
+            </div>
+          </div>
+          <button aria-label="Tutup" class="close-button" data-close-dialog="">&times;</button>
+        </div>
+
+        <div class="modal-body">
+          <form class="modal-form" data-demo-form=""
+            data-success="Penugasan welder berhasil dibuat." novalidate="">
+
+            <div class="field">
+              <label>Pilih Proyek *</label>
+              <select required="">
+                <option>Rangka Kanopi Baja WF 150 &middot; KW-023 &middot; CV. Maju Bersama &middot; Batu</option>
+                <option>Pagar Besi Hollow 4x4 &middot; KW-024</option>
+                <option>Tangki Tekan Pressure Vessel &middot; KW-022</option>
+              </select>
+            </div>
+
+            <div class="field-grid">
+              <div class="field">
+                <label>Tim Kerja *</label>
+                <select required="">
+                  <option>Tim B</option>
+                  <option>Tim A</option>
+                  <option>Tim C</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Shift Kerja *</label>
+                <select required="">
+                  <option>Pagi &middot; 08.00&ndash;16.00</option>
+                  <option>Siang &middot; 13.00&ndash;21.00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Periode Penugasan *</label>
+              <div class="field-grid">
+                <div class="field">
+                  <small class="modal-helper">Tanggal Mulai</small>
+                  <input required="" type="date" value="2026-11-23"/>
+                </div>
+                <div class="field">
+                  <small class="modal-helper">Tanggal Selesai</small>
+                  <input required="" type="date" value="2026-12-05"/>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-head select-welder-heading">
+              <div>
+                <h3 class="modal-section-title">Pilih Anggota Welder *</h3>
+                <p class="modal-helper">Centang welder yang akan ditempatkan pada proyek ini.</p>
+              </div>
+              <b class="selected-welder-count">2 welder dipilih</b>
+            </div>
+
+            <div class="modal-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Welder</th>
+                    <th>Keahlian</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <label class="select-person">
+                        <input checked="" data-welder-check="" type="checkbox"/>
+                        <span class="person-initial tint-green">BS</span>
+                        <span><b>Bima Santoso</b><small>WLD-004</small></span>
+                      </label>
+                    </td>
+                    <td><span class="tag">SMAW 3G</span> <span class="tag">MIG</span></td>
+                    <td><span class="badge badge-green">Tersedia</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <label class="select-person">
+                        <input checked="" data-welder-check="" type="checkbox"/>
+                        <span class="person-initial tint-yellow">YP</span>
+                        <span><b>Yuda Pratama</b><small>WLD-006</small></span>
+                      </label>
+                    </td>
+                    <td><span class="tag">SMAW 2G</span> <span class="tag">FCAW</span></td>
+                    <td><span class="badge badge-green">Tersedia</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <label class="select-person">
+                        <input data-welder-check="" disabled="" type="checkbox"/>
+                        <span class="person-initial">AR</span>
+                        <span><b>Arif Rahman</b><small>WLD-001</small></span>
+                      </label>
+                    </td>
+                    <td><span class="tag">SMAW 3G</span> <span class="tag">FCAW</span></td>
+                    <td><span class="badge badge-orange">Sudah Ditugaskan</span></td>
+                  </tr>
+
+                  <tr>
+                    <td>
+                      <label class="select-person">
+                        <input data-welder-check="" disabled="" type="checkbox"/>
+                        <span class="person-initial tint-two">DS</span>
+                        <span><b>Dimas Saputra</b><small>WLD-002</small></span>
+                      </label>
+                    </td>
+                    <td><span class="tag">GTAW 6G</span> <span class="tag">SMAW</span></td>
+                    <td><span class="badge badge-orange">Sudah Ditugaskan</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="field">
+              <label>Catatan Penugasan <span class="muted">(Opsional)</span></label>
+              <textarea placeholder="Contoh: Pastikan material dan peralatan las tersedia sebelum pekerjaan dimulai."></textarea>
+            </div>
+
+            <div class="modal-foot">
+              <span class="modal-footer-note">2 welder dipilih &middot; Penugasan akan masuk ke jadwal Tim B.</span>
+              <button class="btn" data-close-dialog="" type="button">Batal</button>
+              <button class="btn btn-primary">Simpan Penugasan</button>
+            </div>
+          </form>
+        </div>
+      </dialog>
+
+    </main>
+  </div>
+</div>
+
+<div aria-live="polite" class="toast" role="status"></div>
+
+<script src="../assets/js/global.js"></script>
+<script src="alokasi-welder.js"></script>
+</body>
+</html>

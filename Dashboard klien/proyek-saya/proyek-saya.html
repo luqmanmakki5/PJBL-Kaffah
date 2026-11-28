@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>
+      Proyek Saya | Kaffah Welding
+    </title>
+    <link rel="stylesheet" href="proyek-saya.css"/>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <a aria-label="Kaffah Welding" class="brand" href="../dashboard/dashboard.html">
+          <img src="../assets/images/logo.png" alt="Kaffah Welding" />
+        </a>
+        <div class="nav-caption">
+          MENU UTAMA
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link" href="../dashboard/dashboard.html">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg></span>
+            <span>
+              Dashboard
+            </span>
+          </a>
+          <a class="nav-link active" href="../proyek-saya/proyek-saya.html">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="1.5"/><path d="M8 7V4h8v3M3 11h18"/></svg></span>
+            <span>
+              Proyek Saya
+            </span>
+          </a>
+          <a class="nav-link" href="../rab/rab.html">
+            <span class="nav-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z"/><path d="M3.5 9.5H19a2 2 0 0 1 2 2v1h-5a2 2 0 0 0 0 4h5M16 14.5h.01"/></svg></span>
+            <span>
+              RAB &amp; Pembayaran
+            </span>
+          </a>
+          <a class="nav-link" href="../dokumentasi-revisi/dokumentasi-revisi.html">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3" width="19" height="18" rx="1.5"/><circle cx="8" cy="8" r="1.4"/><path d="m4.5 17 5-5 3.5 3 3-4 3.5 6"/></svg></span>
+            <span>
+              Dokumentasi &amp; Revisi
+            </span>
+          </a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a class="account-mini" href="../pengaturan-akun/pengaturan-akun.html">
+            <span class="avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M3 21a9 9 0 0 1 18 0"/></svg></span>
+            <span>
+              <strong>
+                Ahmad Santoso
+              </strong>
+              <small>
+                Klien
+              </small>
+            </span>
+            <span class="chevron">⌄</span>
+          </a>
+          <a class="logout-link" href="../../kaffah-auth/auth.html">
+            <span class="logout-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M13 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg></span>
+            Logout
+          </a>
+          <div class="copyright">
+            &copy; 2026 Kaffah Welding
+          </div>
+        </div>
+      </aside>
+      <div class="main-area">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button aria-label="Buka menu" class="icon-button menu-toggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+          </div>
+          <div class="topbar-right">
+            <button aria-label="Notifikasi" class="icon-button notification-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+              <span class="notification-dot">
+              </span>
+            </button>
+            <a class="user-trigger" href="../pengaturan-akun/pengaturan-akun.html">
+              <span class="avatar">
+                A
+              </span>
+              <span>
+                Ahmad Santoso
+              </span>
+            </a>
+          </div>
+          <div class="dropdown notification-dropdown">
+            <div class="dropdown-head">
+              <strong>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> &nbsp;Notifikasi
+              </strong>
+              <small>
+                3 baru
+              </small>
+            </div>
+            <div class="dropdown-item">
+              <span class="mini-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19.5V4.5M4 19.5H21"/><path d="m7 15 4-4 3 2 5-6"/><path d="M15.5 7H19v3.5"/></svg></span>
+              <div>
+                <strong>
+                  Progres proyek diperbarui
+                </strong>
+                <small>
+                  Proyek Pagar Besi Hollow kini mencapai 92%.
+                </small>
+              </div>
+            </div>
+            <div class="dropdown-item">
+              <span class="mini-icon" style="background:#fff0e9;color:#f45b0b"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3.5" width="18" height="17" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m4 17 5-5 3.5 3 2.5-2.5 5 5"/></svg></span>
+              <div>
+                <strong>
+                  Dokumentasi baru ditambahkan
+                </strong>
+                <small>
+                  Foto hasil finishing diunggah oleh Manajer.
+                </small>
+              </div>
+            </div>
+            <div class="dropdown-item">
+              <span class="mini-icon" style="background:#eef3fb;color:#6e91c2"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2Z"/><path d="M14 3.5V8h4M8 13h4M8 16h2"/><path d="m13 16 1.5 1.5L18 14"/></svg></span>
+              <div>
+                <strong>
+                  RAB proyek disetujui
+                </strong>
+                <small>
+                  Rincian anggaran telah disetujui.
+                </small>
+              </div>
+            </div>
+            <a class="dropdown-footer" href="../notifikasi/notifikasi.html">
+              Lihat semua notifikasi&nbsp; &rarr;
+            </a>
+          </div>
+        </header>
+        <main class="page-content">
+          <div class="page-heading">
+            <div>
+              <h1>
+                Proyek Saya
+              </h1>
+              <p>
+                Pantau semua proyek, lihat progres pengerjaan, dan buka detail pekerjaan Anda.
+              </p>
+            </div>
+          </div>
+          <div class="toolbar">
+            <label class="search-box">
+              <span style="font-size:23px;color:#8194ae">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+              </span>
+              <input data-project-search="" placeholder="Cari nama atau kode proyek..." type="search"/>
+            </label>
+            <select data-project-status="">
+              <option value="all">
+                Semua Status
+              </option>
+              <option value="running">
+                Berjalan
+              </option>
+              <option value="finished">
+                Selesai
+              </option>
+            </select>
+            <select>
+              <option>
+                Terbaru
+              </option>
+              <option>
+                Terlama
+              </option>
+            </select>
+          </div>
+          <section class="grid grid-2">
+            <article class="card card-pad" data-project-card="">
+              <div class="card-title">
+                <h2>
+                  Daftar Proyek
+                </h2>
+                <span class="muted small">
+                  1 proyek
+                </span>
+              </div>
+              <div class="project-list-card">
+                <img alt="Pagar besi hollow" src="../assets/images/project-card.jpg"/>
+                <div class="project-list-content">
+                  <div class="eyebrow">
+                    PROYEK BERJALAN
+                  </div>
+                  <h2>
+                    Pagar Besi Hollow 4&times;4 Minimalis
+                  </h2>
+                  <p class="project-id">
+                    KW-024 &bull; PT. Indah Jaya
+                  </p>
+                  <div class="location">
+                    <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> &nbsp;Surabaya
+                  </div>
+                  <span class="badge green">
+                    Dalam Pengerjaan
+                  </span>
+                  <div style="margin-top:15px;display:flex;align-items:center;gap:10px">
+                    <span class="muted small">
+                      Progres Pengerjaan
+                    </span>
+                    <strong style="margin-left:auto">
+                      92%
+                    </strong>
+                  </div>
+                  <div class="progress-track" style="margin-top:6px">
+                    <div class="progress-value" style="width:92%">
+                    </div>
+                  </div>
+                  <div class="project-list-footer">
+                    <span class="project-stage is-done"><strong>Persiapan</strong><small>Selesai</small></span>
+                    <span class="project-stage is-done"><strong>Fabrikasi</strong><small>Selesai</small></span>
+                    <span class="project-stage is-current"><strong>Finishing</strong><small>Berlangsung</small></span>
+                    <span class="project-stage is-pending"><strong>QC &amp; Serah Terima</strong><small>Berikutnya</small></span>
+                    <a class="text-link" href="../detail-proyek/detail-proyek.html">Lihat Detail　&rsaquo;</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="card card-pad">
+              <div class="card-title">
+                <h2>
+                  Ringkasan Proyek
+                </h2>
+                <a href="../detail-proyek/detail-proyek.html">
+                  Lihat Detail &rsaquo;
+                </a>
+              </div>
+              <div style="display:flex;align-items:center;justify-content:space-between">
+                <strong style="font-size:36px">
+                  92%
+                </strong>
+                <span class="badge green">
+                  Berjalan
+                </span>
+              </div>
+              <div class="muted small">
+                Progres proyek saat ini
+              </div>
+              <div class="progress-track" style="margin:12px 0 18px">
+                <div class="progress-value" style="width:92%">
+                </div>
+              </div>
+              <div class="grid grid-2-equal" style="padding:5px 0 18px;border-top:1px solid #edf1f6">
+                <div>
+                  <span class="muted tiny">
+                    <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Lokasi Proyek
+                  </span>
+                  <strong style="display:block;font-size:11px;margin-top:6px">
+                    Surabaya
+                  </strong>
+                </div>
+                <div>
+                  <span class="muted tiny">
+                    <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h3M14 14h3M7 17h3"/></svg> Target Selesai
+                  </span>
+                  <strong style="display:block;font-size:11px;margin-top:6px">
+                    30 Nov 2026
+                  </strong>
+                </div>
+              </div>
+              <a class="btn btn-primary btn-wide" href="../detail-proyek/detail-proyek.html">
+                Buka Detail Proyek　&rsaquo;
+              </a>
+            </article>
+          </section>
+          <section class="grid grid-2 top-gap">
+            <article class="card card-pad">
+              <div class="card-title">
+                <h2>
+                  Aktivitas Proyek
+                </h2>
+                <a href="../notifikasi/notifikasi.html">
+                  Lihat Semua　&rsaquo;
+                </a>
+              </div>
+              <div class="activity-list">
+                <div class="activity-item">
+                  <span class="activity-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19.5V4.5M4 19.5H21"/><path d="m7 15 4-4 3 2 5-6"/><path d="M15.5 7H19v3.5"/></svg></span>
+                  <div>
+                    <strong>
+                      Progres finishing diperbarui menjadi 92%
+                    </strong>
+                    <small>
+                      22 Nov 2026 &bull; 14.30 WIB
+                    </small>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3.5" width="18" height="17" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m4 17 5-5 3.5 3 2.5-2.5 5 5"/></svg></span>
+                  <div>
+                    <strong>
+                      Dokumentasi foto terbaru telah diunggah
+                    </strong>
+                    <small>
+                      21 Nov 2026 &bull; 16.45 WIB
+                    </small>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2Z"/><path d="M14 3.5V8h4M8 13h4M8 16h2"/><path d="m13 16 1.5 1.5L18 14"/></svg></span>
+                  <div>
+                    <strong>
+                      RAB proyek telah disetujui
+                    </strong>
+                    <small>
+                      18 Nov 2026 &bull; 10.20 WIB
+                    </small>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16.5 9"/></svg></span>
+                  <div>
+                    <strong>
+                      Tahap fabrikasi telah selesai
+                    </strong>
+                    <small>
+                      16 Nov 2026 &bull; 09.15 WIB
+                    </small>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="card card-pad">
+              <div class="card-title">
+                <h2>
+                  Tahapan Pengerjaan
+                </h2>
+                <span class="badge green">
+                  92% selesai
+                </span>
+              </div>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span class="timeline-marker"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7.5"/></svg></span>
+                  <div>
+                    <strong>
+                      Persiapan
+                    </strong>
+                    <small>
+                      Selesai
+                    </small>
+                  </div>
+                  <span class="badge green">
+                    Selesai
+                  </span>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-marker"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7.5"/></svg></span>
+                  <div>
+                    <strong>
+                      Fabrikasi
+                    </strong>
+                    <small>
+                      Selesai
+                    </small>
+                  </div>
+                  <span class="badge green">
+                    Selesai
+                  </span>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-marker current"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                  <div>
+                    <strong>
+                      Finishing
+                    </strong>
+                    <small>
+                      Sedang dikerjakan
+                    </small>
+                  </div>
+                  <span class="badge orange">
+                    Berlangsung
+                  </span>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-marker pending"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                  <div>
+                    <strong>
+                      QC &amp; Serah Terima
+                    </strong>
+                    <small>
+                      Menunggu
+                    </small>
+                  </div>
+                  <span class="badge gray">
+                    Menunggu
+                  </span>
+                </div>
+              </div>
+            </article>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="proyek-saya.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f4f6fb" name="theme-color"/>
+  <title>QC &amp; Inspeksi | Kaffah Welding</title>
+  <link href="../assets/css/global.css" rel="stylesheet"/>
+  <link href="qc-inspeksi.css" rel="stylesheet"/>
+</head>
+
+<body data-page="qc-inspeksi">
+  <div class="app-shell">
+    <aside aria-label="Navigasi utama" class="sidebar">
+      <a aria-label="Kaffah Welding Dashboard" class="brand" href="../dashboard/dashboard.html">
+        <img alt="Kaffah Welding" src="../assets/logo.png"/>
+      </a>
+
+      <div class="nav-label">
+        MENU UTAMA
+      </div>
+
+      <nav class="main-nav">
+        <a class="nav-link" href="../dashboard/dashboard.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="1.15"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.15"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.15"/>
+              <rect x="14" y="14" width="7" height="7" rx="1.15"/>
+            </svg>
+          </span>
+          <span>Dashboard</span>
+        </a>
+
+        <a class="nav-link" href="../progres-proyek/progres-proyek.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 20.5V14h4.3v6.5M9.8 20.5V10h4.3v10.5M16.5 20.5V5h4.3v15.5"/>
+              <path d="m3 9 6.1-3.8 4.1 1.1L21 2.8"/>
+            </svg>
+          </span>
+          <span>Progres Proyek</span>
+        </a>
+
+        <a class="nav-link" href="../alokasi-welder/alokasi-welder.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/>
+              <circle cx="9.5" cy="7" r="4"/>
+              <path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </span>
+          <span>Alokasi Welder &amp; Tag</span>
+        </a>
+
+        <a class="nav-link active" href="../qc-inspeksi/qc-inspeksi.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+              <path d="m8.7 12.2 2.2 2.2 4.5-4.7"/>
+            </svg>
+          </span>
+          <span>QC &amp; Inspeksi</span>
+        </a>
+
+        <a class="nav-link" href="../rab-keuangan/rab-keuangan.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="3" y="4.5" width="18" height="15" rx="1.8"/>
+              <path d="M3 8.5h18"/>
+              <path d="M15.1 13.2h5.2v4h-5.2a2 2 0 0 1 0-4Z"/>
+              <path d="M7 6.4h.01"/>
+            </svg>
+          </span>
+          <span>RAB &amp; Keuangan</span>
+        </a>
+
+        <a class="nav-link" href="../arsip-laporan/arsip-laporan.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/>
+              <path d="M14 2.5v6h6M8 13h8M8 17h8"/>
+            </svg>
+          </span>
+          <span>Arsip &amp; Laporan</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-spacer"></div>
+
+      <a class="sidebar-user" href="../pengaturan-akun/pengaturan-akun.html">
+        <span class="user-photo">
+          <img alt="" src="../assets/avatar.jpg"/>
+        </span>
+        <span>
+          <span class="user-name">Budi Santoso</span>
+          <span class="user-role">Manajer Proyek</span>
+        </span>
+        <span class="user-caret" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </span>
+      </a>
+
+      <a href="../../kaffah-auth/auth.html" class="logout-button">
+        <span aria-hidden="true" class="logout-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21H10"/>
+            <path d="M13 8l5 4-5 4M18 12H8"/>
+          </svg>
+        </span>
+        Logout
+      </a>
+    </aside>
+
+    <div class="mobile-backdrop"></div>
+
+    <div class="main-area">
+      <header class="topbar">
+        <button aria-label="Buka menu" class="icon-button" data-menu-toggle="" type="button">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <div class="top-actions">
+          <div class="notification-area">
+            <button
+              aria-controls="notificationPopover"
+              aria-expanded="false"
+              aria-label="Buka notifikasi"
+              class="icon-button notification-link"
+              data-notification-toggle=""
+              type="button"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path>
+              </svg>
+              <span class="notification-dot"></span>
+            </button>
+
+            <section
+              aria-label="Notifikasi terbaru"
+              class="notification-popover"
+              data-notification-popover=""
+              hidden=""
+              id="notificationPopover"
+            >
+              <div class="notification-popover-head">
+                <h2>Notifikasi</h2>
+                <span class="notification-unread-count">3 baru</span>
+              </div>
+
+              <p class="notification-date">
+                HARI INI &middot; 21 NOVEMBER 2026
+              </p>
+
+              <a class="notification-preview preview-orange" href="../qc-inspeksi/qc-inspeksi.html">
+                <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 21 19H3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+                <span>
+                  <b>Hasil QC perlu perbaikan</b>
+                  <small>
+                    Rangka Kanopi Baja WF 150 memerlukan tindak lanjut pada hasil pemeriksaan las.
+                  </small>
+                  <em>09.42 &middot; QC &amp; Inspeksi</em>
+                </span>
+              </a>
+
+              <a class="notification-preview preview-blue" href="../progres-proyek/progres-proyek.html">
+                <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></span>
+                <span>
+                  <b>Progres proyek diperbarui</b>
+                  <small>
+                    Pagar Besi Hollow 4x4 Minimalis berubah dari 75% menjadi 92%.
+                  </small>
+                  <em>09.15 &middot; Progres Proyek</em>
+                </span>
+              </a>
+
+              <a class="notification-preview" href="../alokasi-welder/alokasi-welder.html">
+                <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+                <span>
+                  <b>Penugasan tim berhasil dibuat</b>
+                  <small>
+                    Tim A ditugaskan untuk proyek Railing Tangga Spiral Stainless.
+                  </small>
+                  <em>08.40 &middot; Alokasi Welder &amp; Tag</em>
+                </span>
+              </a>
+
+              <p class="notification-date yesterday">KEMARIN</p>
+
+              <a class="notification-preview compact-preview" href="../rab-keuangan/rab-keuangan.html">
+                <span class="preview-icon preview-green"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+                <span>
+                  <b>Pembayaran DP telah dicatat</b>
+                  <em>15.30 &middot; RAB &amp; Keuangan</em>
+                </span>
+              </a>
+
+              <a class="notification-view-all" href="../notifikasi/notifikasi.html">
+                Lihat Semua Notifikasi
+              </a>
+            </section>
+          </div>
+
+          <a aria-label="Buka Pengaturan Akun" class="top-avatar" href="../pengaturan-akun/pengaturan-akun.html">B</a>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div class="page-heading">
+          <div>
+            <h1>QC &amp; Inspeksi</h1>
+            <p>
+              Proyek yang memasuki tahap pemeriksaan akan muncul otomatis di antrean QC.
+            </p>
+          </div>
+        </div>
+
+        <section class="card qc-tabs">
+          <div class="tabs" data-tab-group="">
+            <button class="tab active" data-tab="all">Semua (08)</button>
+            <button class="tab" data-tab="waiting">Menunggu (03)</button>
+            <button class="tab" data-tab="checked">Diperiksa (02)</button>
+            <button class="tab" data-tab="passed">Lolos QC (02)</button>
+            <button class="tab" data-tab="repair">Perlu Perbaikan (01)</button>
+            <span class="subtext">Antrean diperbarui otomatis</span>
+            <span class="subtext">21 Nov 2026</span>
+          </div>
+        </section>
+
+        <div class="qc-main-grid">
+          <section class="card queue-card">
+            <div class="section-head">
+              <div>
+                <h2 class="card-title">Antrean Pemeriksaan</h2>
+                <p class="subtext">Dipicu otomatis dari tahap proyek</p>
+              </div>
+              <span class="badge badge-green">8 proyek</span>
+            </div>
+
+            <div class="queue-list">
+              <button
+                class="queue-item active"
+                data-qc-code="KW-024 &middot; PT. Indah Jaya"
+                data-qc-date="22 November 2026"
+                data-qc-project="Pagar Besi Hollow 4x4 Minimalis"
+                data-state="waiting"
+              >
+                <b>Pagar Besi Hollow 4x4</b>
+                <small>KW-024 &middot; PT. Indah Jaya</small>
+                <small>Inspeksi visual hasil las</small>
+                <span class="badge badge-orange">Menunggu QC</span>
+                <time>21 Nov</time>
+              </button>
+
+              <button
+                class="queue-item"
+                data-qc-code="KW-023 &middot; CV. Maju Bersama"
+                data-qc-date="23 November 2026"
+                data-qc-project="Rangka Kanopi Baja WF 150"
+                data-state="waiting"
+              >
+                <b>Rangka Kanopi Baja WF 150</b>
+                <small>KW-023 &middot; CV. Maju Bersama</small>
+                <small>Pemeriksaan dimensi</small>
+                <span class="badge badge-orange">Menunggu QC</span>
+                <time>23 Nov</time>
+              </button>
+
+              <button
+                class="queue-item"
+                data-qc-code="KW-022 &middot; PT. Tirta Abadi"
+                data-qc-date="24 November 2026"
+                data-qc-project="Tangki Tekan Pressure Vessel"
+                data-state="checked"
+              >
+                <b>Tangki Tekan Pressure Vessel</b>
+                <small>KW-022 &middot; PT. Tirta Abadi</small>
+                <small>Uji hasil pengelasan</small>
+                <span class="badge badge-blue">Sedang diperiksa</span>
+                <time>21 Nov</time>
+              </button>
+
+              <button
+                class="queue-item"
+                data-qc-code="KW-018 &middot; Dimas Pratama"
+                data-qc-date="24 November 2026"
+                data-qc-project="Kanopi Garasi Rumah"
+                data-state="repair"
+              >
+                <b>Kanopi Garasi Rumah</b>
+                <small>KW-018 &middot; Dimas Pratama</small>
+                <small>Inspeksi ulang finishing</small>
+                <span class="badge badge-red">Perlu perbaikan</span>
+                <time>24 Nov</time>
+              </button>
+
+              <button
+                class="queue-item"
+                data-qc-code="KW-018 &middot; Perumahan Griya Asri"
+                data-qc-date="20 November 2026"
+                data-qc-project="Pintu Gerbang Laser Cutting"
+                data-state="passed"
+              >
+                <b>Pintu Gerbang Laser Cutting</b>
+                <small>KW-018 &middot; Perumahan Griya Asri</small>
+                <small>Pemeriksaan akhir selesai</small>
+                <span class="badge badge-green">Lolos QC</span>
+                <time>20 Nov</time>
+              </button>
+            </div>
+          </section>
+
+          <section class="card inspection-card">
+            <div class="section-head">
+              <h2 class="card-title">Pemeriksaan Proyek</h2>
+              <span class="badge badge-orange" id="qcStatus">Menunggu QC</span>
+            </div>
+
+            <h3 id="qcProjectName">
+              Pagar Besi Hollow 4x4 Minimalis
+            </h3>
+
+            <p class="subtext" id="qcProjectCode">
+              KW-024 &middot; PT. Indah Jaya &middot; Malang
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="section-head">
+              <div>
+                <b>Jenis Pemeriksaan</b>
+                <p class="subtext">Inspeksi visual hasil pengelasan</p>
+              </div>
+              <small class="subtext">4 poin checklist</small>
+            </div>
+
+            <div class="checklist">
+              <label class="check-row">
+                <input type="checkbox"/>
+                <span>
+                  <b>Kondisi permukaan hasil las</b>
+                  <small>Tidak ada retak, pori, atau cacat visual</small>
+                </span>
+                <em>Belum dicek</em>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox"/>
+                <span>
+                  <b>Kesesuaian dimensi</b>
+                  <small>Ukuran sesuai gambar kerja dan spesifikasi</small>
+                </span>
+                <em>Belum dicek</em>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox"/>
+                <span>
+                  <b>Kerapian konstruksi</b>
+                  <small>Sambungan dan komponen terpasang rapi</small>
+                </span>
+                <em>Belum dicek</em>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox"/>
+                <span>
+                  <b>Finishing dan kebersihan</b>
+                  <small>Permukaan bersih dan siap tahap berikutnya</small>
+                </span>
+                <em>Belum dicek</em>
+              </label>
+            </div>
+
+            <div class="inspection-foot">
+              <span class="subtext">
+                Checklist diisi oleh petugas saat pemeriksaan berlangsung.
+              </span>
+              <button class="btn btn-primary" id="startInspection">
+                Mulai Pemeriksaan
+              </button>
+            </div>
+          </section>
+
+          <aside class="card qc-staff">
+            <h2 class="card-title">Petugas &amp; Hasil</h2>
+            <p class="subtext">Pemeriksaan proyek terpilih</p>
+
+            <div class="divider"></div>
+
+            <b class="tiny-label">Petugas QC</b>
+
+            <div class="staff-line">
+              <span class="person-initial">BS</span>
+              <div>
+                <b>Budi Santoso</b>
+                <small>Manajer Proyek</small>
+              </div>
+            </div>
+
+            <b class="tiny-label">Jadwal Pemeriksaan</b>
+            <b id="qcSchedule">22 November 2026</b>
+
+            <div class="divider"></div>
+
+            <b class="tiny-label">Hasil Inspeksi</b>
+
+            <div class="result-empty" id="qcResult">
+              &nbsp;pengiriman            </div>
+
+            <div class="field">
+              <label>Catatan Pemeriksaan</label>
+              <textarea
+                id="qcNotes"
+                placeholder="Catatan akan muncul setelah petugas mengisi checklist QC."
+              ></textarea>
+            </div>
+
+            <button class="btn btn-primary full-btn" disabled="" id="saveQC">
+              Simpan Hasil QC
+            </button>
+          </aside>
+        </div>
+
+        <div class="qc-lower-grid">
+          <section class="card">
+            <h2 class="card-title">Dokumentasi Pemeriksaan</h2>
+
+            <p class="subtext">
+              Foto kondisi proyek yang terkait dengan pemeriksaan
+            </p>
+
+            <div class="qc-photos">
+              <figure>
+                <img alt="Pagar besi" src="../assets/images/proyek-pagar.jpg"/>
+                <figcaption>Pagar besi &middot; Kondisi rangka</figcaption>
+              </figure>
+
+              <figure>
+                <img alt="Kanopi" src="../assets/images/proyek-kanopi.jpg"/>
+                <figcaption>Contoh fabrikasi kanopi</figcaption>
+              </figure>
+
+              <figure>
+                <img alt="Area pengelasan" src="../assets/images/welder-banner.jpg"/>
+                <figcaption>Dokumentasi area pengelasan</figcaption>
+              </figure>
+            </div>
+
+            <label class="upload-link">
+              <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Tambah foto hasil inspeksi
+              <input accept="image/*" hidden="" id="qcPhotoUpload" multiple="" type="file"/>
+            </label>
+
+            <p class="subtext">
+              Dokumentasi disimpan pada riwayat QC proyek terkait.
+            </p>
+          </section>
+
+          <section class="card">
+            <h2 class="card-title">Riwayat Pemeriksaan</h2>
+
+            <p class="subtext">Aktivitas QC terbaru</p>
+
+            <div class="history-list">
+              <p>
+                <i class="green-dot"></i>
+                <b>Pintu Gerbang Laser Cutting</b>
+                <small>21 Nov 2026 &middot; Lolos QC &middot; Budi Santoso</small>
+              </p>
+
+              <p>
+                <i class="blue-dot"></i>
+                <b>Tangki Tekan Pressure Vessel</b>
+                <small>20 Nov 2026 &middot; Sedang diperiksa</small>
+              </p>
+
+              <p>
+                <i class="orange-dot"></i>
+                <b>Rangka Kanopi Baja WF 150</b>
+                <small>19 Nov 2026 &middot; Menunggu pemeriksaan</small>
+              </p>
+            </div>
+
+            <button class="btn full-btn">
+              Lihat semua riwayat QC &rarr;
+            </button>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div aria-live="polite" class="toast" role="status"></div>
+  <script src="../assets/js/global.js"></script>
+  <script src="qc-inspeksi.js"></script>
+</body>
+</html>

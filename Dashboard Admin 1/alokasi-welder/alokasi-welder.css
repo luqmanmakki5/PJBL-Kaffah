@@ -1,0 +1,164 @@
+.allocation-controls    {
+  padding:8px 12px;
+  margin-bottom:14px
+}
+.allocation-controls .tabs    {
+  border:0;
+  padding:0;
+  gap:8px
+}
+.allocation-controls .tab    {
+  padding:0 20px
+}
+.allocation-controls .subtext    {
+  border-left:1px solid var(--line);
+  padding-left:18px;
+  margin-left:8px
+}
+.allocation-controls .sort-text    {
+  margin-left:auto
+}
+.person-cell    {
+  display:flex;
+  align-items:center;
+  gap:10px
+}
+.person-cell b,.person-cell small,.person-cell div    {
+  display:block
+}
+.person-cell b    {
+  font-size:12px
+}
+.person-cell small    {
+  font-size:10px;
+  color:#8b9cb8;
+  margin-top:4px
+}
+.person-initial    {
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  background:#e8eef7;
+  color:#5c7398;
+  display:inline-grid;
+  place-items:center;
+  font-size:10px;
+  font-weight:700;
+  flex:none
+}
+.tint-two    {
+  background:#f4e9e1;
+  color:#9b7157
+}
+.tint-green    {
+  background:#e5f2ee;
+  color:#258d76
+}
+.tint-pink    {
+  background:#f2eafa;
+  color:#8c6bb2
+}
+.tint-yellow    {
+  background:#f4eee2;
+  color:#9c8454
+}
+.tag    {
+  display:inline-flex;
+  background:#edf2f8;
+  border-radius:15px;
+  padding:6px 9px;
+  color:#657b9e;
+  font-size:9px;
+  font-weight:700
+}
+.text-action    {
+  border:0;
+  background:transparent;
+  color:var(--orange);
+  font-size:11px;
+  font-weight:700;
+  padding:7px 4px
+}
+.text-action:hover    {
+  text-decoration:underline
+}
+.table-wrap td small    {
+  display:block;
+  font-size:10px;
+  color:#8b9cb8;
+  margin-top:4px
+}
+.schedule-card    {
+  margin-top:14px;
+  padding:16px 20px
+}
+.schedule-card .section-head    {
+  margin-bottom:12px
+}
+.schedule-table    {
+  min-width:740px
+}
+.schedule-table thead th    {
+  text-align:center
+}
+.schedule-table tbody th    {
+  background:#fff;
+  border-bottom:1px solid #e8edf5;
+  font-size:11px;
+  padding:8px 12px
+}
+.schedule-table td    {
+  text-align:center;
+  border:1px solid #edf1f6;
+  height:42px
+}
+.schedule-tag    {
+  display:block;
+  border-radius:8px;
+  background:#fff0e9;
+  color:#ee5c17;
+  font-size:10px;
+  font-weight:700;
+  padding:7px 6px
+}
+.schedule-tag.blue    {
+  background:#edf2fa;
+  color:#5d779e
+}
+.schedule-tag.green    {
+  background:#e7f4f0;
+  color:#27977c
+}
+.page-heading .page-actions > select.searchbox {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 42px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    cursor: pointer;
+}
+@media(max-width:850px)    {
+  .allocation-controls .tabs    {
+    overflow:auto;
+    flex-wrap:nowrap
+  }
+  .allocation-controls .subtext    {
+    display:none
+  }
+  .allocation-controls .sort-text    {
+    display:none
+  }
+  .page-heading .page-actions    {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    width:100%
+  }
+  .page-heading .search-wrap    {
+    grid-column:1 / -1
+  }
+  .schedule-card    {
+    padding:14px
+  }
+}

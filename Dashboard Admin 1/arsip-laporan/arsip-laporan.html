@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="#f4f6fb" name="theme-color" />
+  <title>Arsip &amp; Laporan | Kaffah Welding</title>
+  <link href="../assets/css/global.css" rel="stylesheet" />
+  <link href="arsip-laporan.css" rel="stylesheet" />
+</head>
+<body data-page="arsip-laporan">
+  <div class="app-shell">
+    <aside aria-label="Navigasi utama" class="sidebar">
+      <a aria-label="Kaffah Welding Dashboard" class="brand" href="../dashboard/dashboard.html">
+        <img alt="Kaffah Welding" src="../assets/logo.png" />
+      </a>
+      <div class="nav-label">MENU UTAMA</div>
+      <nav class="main-nav">
+        <a class="nav-link" href="../dashboard/dashboard.html">
+          <span class="nav-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.15"/><rect x="14" y="3" width="7" height="7" rx="1.15"/><rect x="3" y="14" width="7" height="7" rx="1.15"/><rect x="14" y="14" width="7" height="7" rx="1.15"/></svg></span>
+          <span>Dashboard</span>
+        </a>
+        <a class="nav-link" href="../progres-proyek/progres-proyek.html">
+          <span class="nav-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20.5V14h4.3v6.5M9.8 20.5V10h4.3v10.5M16.5 20.5V5h4.3v15.5"/><path d="m3 9 6.1-3.8 4.1 1.1L21 2.8"/></svg></span>
+          <span>Progres Proyek</span>
+        </a>
+        <a class="nav-link" href="../alokasi-welder/alokasi-welder.html">
+          <span class="nav-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <span>Alokasi Welder &amp; Tag</span>
+        </a>
+        <a class="nav-link" href="../qc-inspeksi/qc-inspeksi.html">
+          <span class="nav-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.7 12.2 2.2 2.2 4.5-4.7"/></svg></span>
+          <span>QC &amp; Inspeksi</span>
+        </a>
+        <a class="nav-link" href="../rab-keuangan/rab-keuangan.html">
+          <span class="nav-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="1.8"/><path d="M3 8.5h18"/><path d="M15.1 13.2h5.2v4h-5.2a2 2 0 0 1 0-4Z"/><path d="M7 6.4h.01"/></svg></span>
+          <span>RAB &amp; Keuangan</span>
+        </a>
+        <a class="nav-link active" href="../arsip-laporan/arsip-laporan.html">
+          <span class="nav-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/><path d="M14 2.5v6h6M8 13h8M8 17h8"/></svg></span>
+          <span>Arsip &amp; Laporan</span>
+        </a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <a class="sidebar-user" href="../pengaturan-akun/pengaturan-akun.html">
+        <span class="user-photo"><img alt="" src="../assets/avatar.jpg" /></span>
+        <span>
+          <span class="user-name">Budi Santoso</span>
+          <span class="user-role">Manajer Proyek</span>
+        </span>
+        <span class="user-caret" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+      </a>
+      <a href="../../kaffah-auth/auth.html" class="logout-button">
+        <span aria-hidden="true" class="logout-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21H10"/>
+            <path d="M13 8l5 4-5 4M18 12H8"/>
+          </svg>
+        </span>
+        Logout
+      </a>
+    </aside>
+
+    <div class="mobile-backdrop"></div>
+    <div class="main-area">
+      <header class="topbar">
+        <button aria-label="Buka menu" class="icon-button" data-menu-toggle="" type="button">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+        <div class="top-actions">
+          <div class="notification-area">
+            <button aria-controls="notificationPopover" aria-expanded="false" aria-label="Buka notifikasi" class="icon-button notification-link" data-notification-toggle="" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg>
+              <span class="notification-dot"></span>
+            </button>
+            <section aria-label="Notifikasi terbaru" class="notification-popover" data-notification-popover="" hidden="" id="notificationPopover">
+              <div class="notification-popover-head">
+                <h2>Notifikasi</h2>
+                <span class="notification-unread-count">3 baru</span>
+              </div>
+              <p class="notification-date">HARI INI &middot; 21 NOVEMBER 2026</p>
+              <a class="notification-preview preview-orange" href="../qc-inspeksi/qc-inspeksi.html">
+                <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 21 19H3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+                <span>
+                  <b>Hasil QC perlu perbaikan</b>
+                  <small>Rangka Kanopi Baja WF 150 memerlukan tindak lanjut pada hasil pemeriksaan las.</small>
+                  <em>09.42 &middot; QC &amp; Inspeksi</em>
+                </span>
+              </a>
+              <a class="notification-preview preview-blue" href="../progres-proyek/progres-proyek.html">
+                <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></span>
+                <span>
+                  <b>Progres proyek diperbarui</b>
+                  <small>Pagar Besi Hollow 4x4 Minimalis berubah dari 75% menjadi 92%.</small>
+                  <em>09.15 &middot; Progres Proyek</em>
+                </span>
+              </a>
+              <a class="notification-preview" href="../alokasi-welder/alokasi-welder.html">
+                <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+                <span>
+                  <b>Penugasan tim berhasil dibuat</b>
+                  <small>Tim A ditugaskan untuk proyek Railing Tangga Spiral Stainless.</small>
+                  <em>08.40 &middot; Alokasi Welder &amp; Tag</em>
+                </span>
+              </a>
+              <p class="notification-date yesterday">KEMARIN</p>
+              <a class="notification-preview compact-preview" href="../rab-keuangan/rab-keuangan.html">
+                <span class="preview-icon preview-green"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+                <span>
+                  <b>Pembayaran DP telah dicatat</b>
+                  <em>15.30 &middot; RAB &amp; Keuangan</em>
+                </span>
+              </a>
+              <a class="notification-view-all" href="../notifikasi/notifikasi.html">Lihat Semua Notifikasi</a>
+            </section>
+          </div>
+          <a aria-label="Buka Pengaturan Akun" class="top-avatar" href="../pengaturan-akun/pengaturan-akun.html">B</a>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div class="page-heading">
+          <div>
+            <h1>Arsip &amp; Laporan</h1>
+            <p>Simpan riwayat proyek selesai dan akses dokumen laporan dalam satu tempat.</p>
+          </div>
+          <div class="page-actions archive-page-actions">
+            <label class="search-wrap" aria-label="Cari proyek atau klien">
+              <svg class="search-mark" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+              <input aria-label="Cari proyek atau klien" class="searchbox" id="archiveSearch" placeholder="Cari proyek / klien..." type="search" />
+            </label>
+            <select aria-label="Pilih bulan" class="searchbox archive-filter" id="archiveMonthFilter">
+              <option value="all">Semua Bulan</option>
+              <option value="01">Januari</option>
+              <option value="02">Februari</option>
+              <option value="03">Maret</option>
+              <option value="04">April</option>
+              <option value="05">Mei</option>
+              <option value="06">Juni</option>
+              <option value="07">Juli</option>
+              <option value="08">Agustus</option>
+              <option value="09">September</option>
+              <option value="10">Oktober</option>
+              <option value="11" selected>November</option>
+              <option value="12">Desember</option>
+            </select>
+            <select aria-label="Pilih tahun" class="searchbox archive-filter" id="archiveYearFilter">
+              <option value="all">Semua Tahun</option>
+              <option value="2026" selected>Tahun 2026</option>
+              <option value="2025">Tahun 2025</option>
+            </select>
+            <button class="btn btn-primary" id="exportArchive" type="button"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 21V5l8-3 8 3v16M2 21h20"/><path d="M8 8h1M15 8h1M8 12h1M15 12h1M11 21v-5h2v5"/></svg> Ekspor Laporan Arsip</button>
+          </div>
+        </div>
+
+        <section class="card archive-stats">
+          <div>
+            <span class="archive-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v4H3zM5 8v12h14V8M9 12h6"/></svg></span>
+            <div>
+              <small>ARSIP PROYEK</small>
+              <b>24 <em>proyek tersimpan</em></b>
+            </div>
+          </div>
+          <div>
+            <span class="archive-icon orange"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/><path d="M14 2.5v6h6M8 13h8M8 17h8"/></svg></span>
+            <div>
+              <small>DOKUMEN LAPORAN</small>
+              <b>86 <em>berkas tersedia</em></b>
+            </div>
+          </div>
+          <div>
+            <span class="archive-icon green"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18M15 14h3"/></svg></span>
+            <div>
+              <small>OMSET PROYEK TERCATAT</small>
+              <b id="monthlyRevenue">Rp89.300.000</b>
+              <em id="revenuePeriodNote">3 proyek pada November 2026 dari 4 proyek yang tercantum</em>
+            </div>
+          </div>
+          <span class="badge badge-muted">Terakhir diperbarui 21 Nov</span>
+        </section>
+
+        <section class="archive-section-head">
+          <div>
+            <h2>Proyek Selesai</h2>
+            <p class="subtext">Riwayat pekerjaan yang telah ditutup dan diarsipkan.</p>
+          </div>
+          <div class="tabs" data-tab-group="">
+            <button class="tab active" data-tab="all" type="button">Semua</button>
+            <button class="tab" data-tab="kanopi" type="button">Kanopi</button>
+            <button class="tab" data-tab="pagar" type="button">Pagar</button>
+            <button class="tab" data-tab="industri" type="button">Industri</button>
+            <button class="tab" data-tab="other" type="button">Lainnya<svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+          </div>
+        </section>
+
+        <div class="archive-grid">
+          <section class="card archive-list-card">
+            <div class="section-head">
+              <div>
+                <h2 class="card-title">Daftar Arsip Proyek</h2>
+                <p class="subtext" id="archiveListCount">Menampilkan 4 dari 24 proyek tersimpan</p>
+              </div>
+            </div>
+            <div class="archive-list" id="archiveList">
+              <button class="archive-item selected" data-archive-title="Pintu Gerbang Laser Cutting" data-category="pagar" data-client="Perumahan Griya Asri" data-date="2026-10-20" data-value="18750000" type="button">
+                <img alt="Pintu gerbang" src="../assets/images/proyek-pagar.jpg" />
+                <span class="archive-item-info">
+                  <b>Pintu Gerbang Laser Cutting</b>
+                  <small>Perumahan Griya Asri &middot; Malang</small>
+                  <small>Selesai 20 Okt 2026 &middot; Tim A</small>
+                  <span class="badge badge-green">Arsip lengkap</span>
+                </span>
+                <span class="archive-value">
+                  <small>NILAI AKHIR</small>
+                  <b>Rp18.750.000</b>
+                  <small>Biaya akhir Rp16.420.000</small>
+                </span>
+                <span class="archive-chevron"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></span>
+              </button>
+              <button class="archive-item" data-archive-title="Kanopi Baja WF 150" data-category="kanopi" data-client="CV. Maju Bersama" data-date="2026-11-15" data-value="27500000" type="button">
+                <img alt="Kanopi baja" src="../assets/images/proyek-kanopi.jpg" />
+                <span class="archive-item-info">
+                  <b>Kanopi Baja WF 150</b>
+                  <small>CV. Maju Bersama &middot; Batu</small>
+                  <small>Selesai 15 Nov 2026 &middot; Tim B</small>
+                  <span class="badge badge-green">Arsip lengkap</span>
+                </span>
+                <span class="archive-value">
+                  <small>NILAI AKHIR</small>
+                  <b>Rp27.500.000</b>
+                  <small>Biaya akhir Rp24.800.000</small>
+                </span>
+                <span class="archive-chevron"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></span>
+              </button>
+              <button class="archive-item" data-archive-title="Tangki Tekan Pressure Vessel" data-category="industri" data-client="PT. Tirta Abadi" data-date="2026-11-12" data-value="45000000" type="button">
+                <img alt="Tangki" src="../assets/images/proyek-tangki.jpg" />
+                <span class="archive-item-info">
+                  <b>Tangki Tekan Pressure Vessel</b>
+                  <small>PT. Tirta Abadi &middot; Surabaya</small>
+                  <small>Selesai 12 Nov 2026 &middot; Tim C</small>
+                  <span class="badge badge-green">Arsip lengkap</span>
+                </span>
+                <span class="archive-value">
+                  <small>NILAI AKHIR</small>
+                  <b>Rp45.000.000</b>
+                  <small>Biaya akhir Rp41.250.000</small>
+                </span>
+                <span class="archive-chevron"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></span>
+              </button>
+              <button class="archive-item compact" data-archive-title="Railing Tangga Spiral Stainless" data-category="lainnya" data-client="Universitas Negeri" data-date="2026-11-08" data-value="16800000" type="button">
+                <img alt="Railing" src="../assets/images/proyek-railing.jpg" />
+                <span class="archive-item-info">
+                  <b>Railing Tangga Spiral Stainless</b>
+                  <small>Universitas Negeri &middot; Selesai Nov 2024 &middot; Tim A</small>
+                </span>
+                <span class="archive-value"><b>Rp16.800.000</b></span>
+              </button>
+            </div>
+          </section>
+
+          <aside class="card archive-detail">
+            <h2 class="card-title">Ringkasan Arsip</h2>
+            <div class="archive-highlight">
+              <img alt="Foto proyek arsip" src="../assets/images/proyek-pagar.jpg" />
+              <div>
+                <b id="archiveDetailTitle">Pintu Gerbang Laser Cutting</b>
+                <small>KW-018 &middot; Proyek selesai</small>
+                <span class="badge badge-green">Terverifikasi</span>
+              </div>
+            </div>
+            <b class="tiny-label">Informasi Proyek</b>
+            <div class="detail-line"><span>Klien</span><b>Perumahan Griya Asri</b></div>
+            <div class="detail-line"><span>Tanggal selesai</span><b>20 Oktober 2026</b></div>
+            <div class="detail-line"><span>Tim welder</span><b>Tim A &middot; 4 orang</b></div>
+            <div class="divider"></div>
+            <b class="tiny-label">Rekap Keuangan Akhir</b>
+            <div class="detail-line"><span>Nilai proyek</span><b>Rp18.750.000</b></div>
+            <div class="detail-line"><span>Biaya pengerjaan</span><b>Rp16.420.000</b></div>
+            <div class="archive-difference"><b>Selisih anggaran</b><strong>Rp2.330.000</strong></div>
+            <b class="tiny-label">Dokumen Terarsip</b>
+            <div class="document-links">
+              <button type="button">RAB Final.pdf <svg class="ui-icon ui-icon-small" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></svg></button>
+              <button type="button">Laporan QC.pdf <svg class="ui-icon ui-icon-small" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></svg></button>
+            </div>
+            <button class="btn btn-soft full-btn" id="downloadArchiveDocs" type="button">Unduh Dokumen Arsip</button>
+          </aside>
+        </div>
+
+        <section class="card archive-timeline">
+          <h2 class="card-title">Riwayat Penyelesaian Proyek</h2>
+          <p class="subtext">Jejak proses sebelum proyek dipindahkan ke arsip.</p>
+          <div class="timeline-row">
+            <div><b>05 Okt 2026</b><i></i><strong>RAB disetujui</strong><small>Anggaran final disepakati</small></div>
+            <div><b>14 Okt 2026</b><i></i><strong>QC dinyatakan lolos</strong><small>Pemeriksaan akhir selesai</small></div>
+            <div><b>18 Okt 2026</b><i></i><strong>Pekerjaan ditutup</strong><small>Progres mencapai 100%</small></div>
+            <div><b>20 Okt 2026</b><i></i><strong>Masuk arsip</strong><small>Dokumen proyek tersimpan</small></div>
+            <div class="upcoming"><b>Berikutnya</b><i></i><strong>Laporan PDF</strong><small>Siap diunduh</small></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div aria-live="polite" class="toast" role="status"></div>
+  <script src="../assets/js/global.js"></script>
+  <script src="arsip-laporan.js"></script>
+</body>
+</html>

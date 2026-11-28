@@ -1,0 +1,323 @@
+/* Kontrol proyek dan aksi pada header RAB */
+.page-heading {
+  align-items: center;
+}
+.page-heading .page-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 12px;
+}
+.page-heading .project-select {
+  width: 300px;
+  min-width: 270px;
+  flex: 0 1 300px;
+  gap: 0;
+}
+.project-select label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.project-select select {
+  height: 52px;
+  padding: 0 15px;
+  border-radius: 16px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+.page-heading .page-actions > .btn {
+  height: 52px;
+  min-width: 133px;
+  padding: 0 20px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+.page-heading .page-actions > .btn-primary {
+  min-width: 141px;
+}
+
+.finance-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(300px, .84fr);
+  gap: 14px;
+}
+.budget-card {
+  padding: 17px 22px;
+}
+.budget-card table {
+  min-width: 620px;
+}
+.budget-card thead th {
+  font-size: 9px;
+}
+.budget-card tbody td {
+  height: 40px;
+  font-size: 10px;
+}
+.budget-card .section-head {
+  margin-bottom: 14px;
+}
+.subtotal {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px 14px;
+  justify-items: end;
+  max-width: 360px;
+  margin: 12px 0 0 auto;
+  color: #8698b4;
+  font-size: 11px;
+}
+.subtotal b {
+  color: #23395d;
+  font-size: 11px;
+}
+.budget-summary {
+  padding: 17px 22px;
+}
+.budget-summary h3 {
+  font-size: 13px;
+  margin: 12px 0;
+}
+.big-money {
+  display: block;
+  font-size: 29px;
+  letter-spacing: -.04em;
+  margin: 6px 0 10px;
+}
+.budget-summary .progress-line {
+  height: 7px;
+  margin: 9px 0;
+}
+.budget-summary .detail-line {
+  margin: 10px 0;
+}
+.green-text {
+  color: var(--green) !important;
+}
+.payment-box {
+  background: #f3f6fa;
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin: 9px 0;
+}
+.payment-box span {
+  font-size: 11px;
+  color: #8798b4;
+}
+.payment-box b {
+  float: right;
+  font-size: 13px;
+}
+.payment-box .progress-line {
+  margin-top: 12px;
+}
+.expenses-card {
+  grid-column: 1;
+  padding: 17px 22px;
+}
+.expenses-card table {
+  min-width: 560px;
+}
+.expenses-card tbody td {
+  height: 44px;
+}
+.expenses-total {
+  background: #f3f6fa;
+  border-radius: 12px;
+  padding: 14px 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+.expenses-total span,
+.expenses-total small {
+  display: block;
+  color: #8798b4;
+  font-size: 11px;
+}
+.expenses-total small {
+  font-size: 9px;
+  margin-top: 5px;
+}
+.expenses-total strong {
+  font-size: 22px;
+}
+.payment-schedule {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 18px 22px;
+}
+.payment-schedule .card-title {
+  font-size: 17px;
+}
+.payment-step {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  padding: 16px 0 16px 7px;
+}
+.payment-step::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 38px;
+  bottom: -4px;
+  width: 2px;
+  background: #dce5f0;
+}
+.payment-step:last-of-type::before {
+  display: none;
+}
+.payment-step > i {
+  width: 17px;
+  height: 17px;
+  border: 2px solid #ef9a35;
+  border-radius: 50%;
+  background: #fff;
+  z-index: 1;
+  flex: none;
+  margin-top: 2px;
+}
+.payment-step.done > i {
+  background: var(--green);
+  border-color: var(--green);
+  position: relative;
+}
+.payment-step.done > i::after {
+  content: "✓";
+  color: white;
+  font-size: 11px;
+  position: absolute;
+  left: 2px;
+  top: -1px;
+}
+.payment-step div {
+  flex: 1;
+  min-width: 0;
+}
+.payment-step b,
+.payment-step small,
+.payment-step strong {
+  display: block;
+}
+.payment-step b {
+  font-size: 12px;
+}
+.payment-step small {
+  font-size: 10px;
+  color: #8798b4;
+  margin-top: 4px;
+}
+.payment-step strong {
+  text-align: right;
+  margin: 8px 0;
+  color: #263a5a;
+  font-size: 12px;
+}
+.payment-step .badge {
+  float: right;
+}
+.status-payment {
+  background: #f2f5f9;
+  border-radius: 10px;
+  padding: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  margin-top: 7px;
+}
+.status-payment strong {
+  color: var(--orange);
+}
+.footnote {
+  margin-top: 14px;
+  font-size: 10px;
+}
+.payment-detail-modal > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+  font-size: 12px;
+}
+.payment-detail-modal > div b {
+  white-space: nowrap;
+}
+.payment-detail-modal .progress-line {
+  margin-top: 16px;
+}
+.project-select select#rabProject {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 42px;
+    background-color: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    cursor: pointer;
+}
+@media (max-width: 1150px) {
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .page-heading .page-actions {
+    width: 100%;
+  }
+  .page-heading .project-select {
+    flex: 1 1 300px;
+  }
+  .finance-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .budget-card,
+  .expenses-card,
+  .payment-schedule {
+    grid-column: 1 / -1;
+  }
+  .payment-schedule {
+    grid-row: auto;
+  }
+}
+@media (max-width: 780px) {
+  .page-heading .page-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+  }
+  .page-heading .project-select {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+  .page-heading .page-actions > .btn {
+    width: 100%;
+    min-width: 0;
+    padding: 0 12px;
+  }
+  .finance-grid {
+    grid-template-columns: 1fr;
+  }
+  .big-money {
+    font-size: 25px;
+  }
+  .expenses-total strong {
+    font-size: 17px;
+  }
+  .subtotal {
+    max-width: none;
+  }
+}

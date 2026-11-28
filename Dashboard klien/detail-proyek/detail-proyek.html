@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>
+      Detail Proyek | Kaffah Welding
+    </title>
+    <link rel="stylesheet" href="detail-proyek.css"/>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <a aria-label="Kaffah Welding" class="brand" href="../dashboard/dashboard.html">
+          <img src="../assets/images/logo.png" alt="Kaffah Welding" />
+        </a>
+        <div class="nav-caption">
+          MENU UTAMA
+        </div>
+        <nav class="nav-list">
+          <a class="nav-link" href="../dashboard/dashboard.html">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9.5V21h14V9.5M9 21v-7h6v7"/></svg></span>
+            <span>
+              Dashboard
+            </span>
+          </a>
+          <a class="nav-link active" href="../proyek-saya/proyek-saya.html">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="1.5"/><path d="M8 7V4h8v3M3 11h18"/></svg></span>
+            <span>
+              Proyek Saya
+            </span>
+          </a>
+          <a class="nav-link" href="../rab/rab.html">
+            <span class="nav-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z"/><path d="M3.5 9.5H19a2 2 0 0 1 2 2v1h-5a2 2 0 0 0 0 4h5M16 14.5h.01"/></svg></span>
+            <span>
+              RAB &amp; Pembayaran
+            </span>
+          </a>
+          <a class="nav-link" href="../dokumentasi-revisi/dokumentasi-revisi.html">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3" width="19" height="18" rx="1.5"/><circle cx="8" cy="8" r="1.4"/><path d="m4.5 17 5-5 3.5 3 3-4 3.5 6"/></svg></span>
+            <span>
+              Dokumentasi &amp; Revisi
+            </span>
+          </a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a class="account-mini" href="../pengaturan-akun/pengaturan-akun.html">
+            <span class="avatar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M3 21a9 9 0 0 1 18 0"/></svg></span>
+            <span>
+              <strong>
+                Ahmad Santoso
+              </strong>
+              <small>
+                Klien
+              </small>
+            </span>
+            <span class="chevron">⌄</span>
+          </a>
+          <a class="logout-link" href="../../kaffah-auth/auth.html">
+            <span class="logout-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M13 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg></span>
+            Logout
+          </a>
+          <div class="copyright">
+            &copy; 2026 Kaffah Welding
+          </div>
+        </div>
+      </aside>
+      <div class="main-area">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button aria-label="Buka menu" class="icon-button menu-toggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+          </div>
+          <div class="topbar-right">
+            <button aria-label="Notifikasi" class="icon-button notification-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+              <span class="notification-dot">
+              </span>
+            </button>
+            <a class="user-trigger" href="../pengaturan-akun/pengaturan-akun.html">
+              <span class="avatar">
+                A
+              </span>
+              <span>
+                Ahmad Santoso
+              </span>
+            </a>
+          </div>
+          <div class="dropdown notification-dropdown">
+            <div class="dropdown-head">
+              <strong>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> &nbsp;Notifikasi
+              </strong>
+              <small>
+                3 baru
+              </small>
+            </div>
+            <div class="dropdown-item">
+              <span class="mini-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19.5V4.5M4 19.5H21"/><path d="m7 15 4-4 3 2 5-6"/><path d="M15.5 7H19v3.5"/></svg></span>
+              <div>
+                <strong>
+                  Progres proyek diperbarui
+                </strong>
+                <small>
+                  Proyek Pagar Besi Hollow kini mencapai 92%.
+                </small>
+              </div>
+            </div>
+            <div class="dropdown-item">
+              <span class="mini-icon" style="background:#fff0e9;color:#f45b0b"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3.5" width="18" height="17" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m4 17 5-5 3.5 3 2.5-2.5 5 5"/></svg></span>
+              <div>
+                <strong>
+                  Dokumentasi baru ditambahkan
+                </strong>
+                <small>
+                  Foto hasil finishing diunggah oleh Manajer.
+                </small>
+              </div>
+            </div>
+            <div class="dropdown-item">
+              <span class="mini-icon" style="background:#eef3fb;color:#6e91c2"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2Z"/><path d="M14 3.5V8h4M8 13h4M8 16h2"/><path d="m13 16 1.5 1.5L18 14"/></svg></span>
+              <div>
+                <strong>
+                  RAB proyek disetujui
+                </strong>
+                <small>
+                  Rincian anggaran telah disetujui.
+                </small>
+              </div>
+            </div>
+            <a class="dropdown-footer" href="../notifikasi/notifikasi.html">
+              Lihat semua notifikasi&nbsp; &rarr;
+            </a>
+          </div>
+        </header>
+        <main class="page-content">
+          <div class="page-heading">
+            <div>
+              <div class="eyebrow">
+                PROYEK SAYA / DETAIL PROYEK
+              </div>
+              <h1>
+                Detail Proyek
+              </h1>
+              <p>
+                Semua informasi pekerjaan Anda, dari material hingga serah terima.
+              </p>
+              <a class="back-link" href="../proyek-saya/proyek-saya.html">
+                &larr; &nbsp;Kembali ke Proyek Saya
+              </a>
+            </div>
+            <span class="badge orange" style="margin-top:30px">
+              KW-024
+            </span>
+          </div>
+          <section class="card project-summary">
+            <img alt="Pagar besi proyek" src="../assets/images/project-card.jpg"/>
+            <div>
+              <div class="eyebrow">
+                PROYEK SEDANG BERJALAN
+              </div>
+              <h2>
+                Pagar Besi Hollow 4&times;4 Minimalis
+              </h2>
+              <div class="project-meta">
+                <strong>
+                  PT. Indah Jaya
+                </strong>
+                &middot;
+                <strong>
+                  KW-024
+                </strong>
+              </div>
+              <div class="project-meta" style="margin-top:16px">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Surabaya　　&boxv;　Mulai 10 November 2026　　&boxv;　Target 30 November 2026
+              </div>
+            </div>
+            <div class="summary-progress">
+              <span class="muted tiny">
+                PROGRES PENGERJAAN
+              </span>
+              <span class="badge green" style="float:right">
+                Dalam proses
+              </span>
+              <strong>
+                92%
+              </strong>
+              <div class="progress-track">
+                <div class="progress-value" style="width:92%">
+                </div>
+              </div>
+              <div class="muted tiny" style="margin-top:9px">
+                Finishing sedang dikerjakan
+              </div>
+            </div>
+          </section>
+          <div data-tab-group="">
+            <div class="tabs">
+              <button class="tab-button active" data-tab="ringkasan">
+                Ringkasan
+              </button>
+              <button class="tab-button" data-tab="material">
+                Material
+              </button>
+              <button class="tab-button" data-tab="tahapan">
+                Tahapan
+              </button>
+              <button class="tab-button" data-tab="qc">
+                QC &amp; Inspeksi
+              </button>
+              <button class="tab-button" data-tab="dokumentasi">
+                Dokumentasi
+              </button>
+              <button class="tab-button" data-tab="pengiriman">
+                Pengiriman
+              </button>
+            </div>
+            <section class="card detail-panel tab-panel" data-panel="ringkasan">
+              <div class="split-panel">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Informasi Proyek
+                    </h2>
+                  </div>
+                  <div class="info-grid">
+                    <div class="info-field">
+                      <label>
+                        Nama Proyek
+                      </label>
+                      <strong>
+                        Pagar Besi Hollow 4&times;4 Minimalis
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Nama Klien
+                      </label>
+                      <strong>
+                        PT. Indah Jaya
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Lokasi Pengerjaan
+                      </label>
+                      <strong>
+                        Surabaya
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Target Penyelesaian
+                      </label>
+                      <strong>
+                        30 November 2026
+                      </strong>
+                    </div>
+                    <div class="info-field" style="grid-column:1/-1">
+                      <label>
+                        Spesifikasi Utama
+                      </label>
+                      <strong>
+                        Besi hollow galvanis 4&times;4 &middot; Finishing powder coating
+                      </strong>
+                    </div>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Sumber Material
+                    </h2>
+                    <span class="badge green">
+                      2 / 3 siap
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Besi hollow 4&times;4
+                    </strong>
+                    <span class="source">
+                      <span class="source-pill">
+                        Kaffah Welding
+                      </span>
+                    </span>
+                    <span class="status">
+                      Sudah diterima
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Plat sambung &amp; aksesori
+                    </strong>
+                    <span class="source">
+                      <span class="source-pill client">
+                        Dibawa klien
+                      </span>
+                    </span>
+                    <span class="status" style="color:var(--orange)">
+                      Menunggu bahan
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Elektroda las
+                    </strong>
+                    <span class="source">
+                      <span class="source-pill">
+                        Kaffah Welding
+                      </span>
+                    </span>
+                    <span class="status">
+                      Sudah diterima
+                    </span>
+                  </div>
+                </section>
+              </div>
+              <div class="grid grid-2-equal top-gap" style="border-top:1px solid var(--line);padding-top:20px">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Tahapan Pengerjaan
+                    </h2>
+                    <span class="badge green">
+                      92% selesai
+                    </span>
+                  </div>
+                  <div class="stage-progress" aria-label="Tahapan pengerjaan proyek">
+                    <div class="stage-item is-done">
+                      <strong>Persiapan</strong>
+                      <small>Selesai</small>
+                    </div>
+                    <div class="stage-item is-done">
+                      <strong>Fabrikasi</strong>
+                      <small>Selesai</small>
+                    </div>
+                    <div class="stage-item is-current" aria-current="step">
+                      <strong>Finishing</strong>
+                      <small>Berlangsung</small>
+                    </div>
+                    <div class="stage-item is-pending">
+                      <strong>QC &amp; Serah Terima</strong>
+                      <small>Berikutnya</small>
+                    </div>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      QC &amp; Inspeksi
+                    </h2>
+                    <span class="badge green">
+                      2 dari 3 lolos
+                    </span>
+                  </div>
+                  <div class="activity-list">
+                    <div class="activity-item">
+                      <span class="step-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7.5"/></svg></span>
+                      <div>
+                        <strong>
+                          Pemeriksaan hasil las
+                        </strong>
+                        <small>
+                          Sambungan dan kekuatan las
+                        </small>
+                      </div>
+                      <b class="small" style="color:var(--green)">
+                        Lolos
+                      </b>
+                    </div>
+                    <div class="activity-item">
+                      <span class="step-icon"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7.5"/></svg></span>
+                      <div>
+                        <strong>
+                          Pemeriksaan dimensi
+                        </strong>
+                        <small>
+                          Ukuran sesuai gambar kerja
+                        </small>
+                      </div>
+                      <b class="small" style="color:var(--green)">
+                        Sesuai
+                      </b>
+                    </div>
+                    <div class="activity-item">
+                      <span class="step-icon pending"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                      <div>
+                        <strong>
+                          Pemeriksaan akhir
+                        </strong>
+                        <small>
+                          Setelah finishing selesai
+                        </small>
+                      </div>
+                      <b class="small muted">
+                        Menunggu
+                      </b>
+                    </div>
+                  </div>
+                </section>
+              </div>
+              <div class="grid grid-2-equal top-gap" style="border-top:1px solid var(--line);padding-top:20px">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Dokumentasi Proyek
+                    </h2>
+                    <a href="../dokumentasi-revisi/dokumentasi-revisi.html">
+                      Lihat semua
+                    </a>
+                  </div>
+                  <div class="photo-grid">
+                    <div class="photo-card">
+                      <img alt="Area pagar" src="../assets/images/project-gate.jpg"/>
+                      <small>
+                        Area pagar &middot; 22 Nov 2026
+                      </small>
+                    </div>
+                    <div class="photo-card">
+                      <img alt="Proses fabrikasi" src="../assets/images/project-house.jpg"/>
+                      <small>
+                        Proses fabrikasi &middot; 21 Nov 2026
+                      </small>
+                    </div>
+                    <div class="photo-card">
+                      <img alt="Hasil finishing" src="../assets/images/project-finish.jpg"/>
+                      <small>
+                        Hasil finishing &middot; 20 Nov 2026
+                      </small>
+                    </div>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Pengiriman &amp; Serah Terima
+                    </h2>
+                    <span class="badge gray">
+                      Belum dijadwalkan
+                    </span>
+                  </div>
+                  <div class="info-grid">
+                    <div class="info-field">
+                      <label>
+                        Jadwal Pengiriman
+                      </label>
+                      <strong>
+                        Menunggu konfirmasi QC akhir
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Alamat Tujuan
+                      </label>
+                      <strong>
+                        PT. Indah Jaya &middot; Surabaya
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Kendaraan
+                      </label>
+                      <strong>
+                        Ditentukan setelah jadwal disetujui
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Penerima
+                      </label>
+                      <strong>
+                        Menunggu konfirmasi klien
+                      </strong>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </section>
+            <section class="card detail-panel tab-panel" data-panel="material" hidden="">
+              <div class="split-panel">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Daftar Material Proyek
+                    </h2>
+                    <span class="badge gray">
+                      3 jenis bahan
+                    </span>
+                  </div>
+                  <p class="muted small">
+                    Bahan yang digunakan dan sumber penyediaannya.
+                  </p>
+                  <div class="material-row">
+                    <strong>
+                      Material
+                    </strong>
+                    <strong class="source">
+                      Sumber
+                    </strong>
+                    <strong class="status">
+                      Status
+                    </strong>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Besi hollow 4&times;4
+                    </strong>
+                    <span class="source">
+                      <span class="source-pill">
+                        Kaffah Welding
+                      </span>
+                    </span>
+                    <span class="status">
+                      Sudah diterima
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Plat sambung &amp; aksesori
+                    </strong>
+                    <span class="source">
+                      <span class="source-pill client">
+                        Dibawa klien
+                      </span>
+                    </span>
+                    <span class="status" style="color:var(--orange)">
+                      Menunggu bahan
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Elektroda las
+                    </strong>
+                    <span class="source">
+                      <span class="source-pill">
+                        Kaffah Welding
+                      </span>
+                    </span>
+                    <span class="status">
+                      Sudah diterima
+                    </span>
+                  </div>
+                  <div class="card" style="background:#f5f8fc;border:0;padding:16px;margin-top:20px">
+                    <strong class="small">
+                      Informasi sumber bahan
+                    </strong>
+                    <p class="small muted">
+                      Sumber material mengikuti pembagian yang telah disepakati untuk proyek ini.
+                    </p>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Kesiapan Material
+                    </h2>
+                    <span class="badge green">
+                      2 / 3 siap
+                    </span>
+                  </div>
+                  <strong style="font-size:43px">
+                    67%
+                  </strong>
+                  <p class="muted small">
+                    Material sudah diterima
+                  </p>
+                  <div class="progress-track">
+                    <div class="progress-value" style="width:67%">
+                    </div>
+                  </div>
+                  <div class="grid grid-2-equal top-gap">
+                    <div class="card" style="background:#f0f7f4;padding:15px;border:0">
+                      <strong style="color:var(--green);font-size:24px">
+                        2
+                      </strong>
+                      <small class="muted">
+                        Diterima
+                      </small>
+                    </div>
+                    <div class="card" style="background:#fff6f1;padding:15px;border:0">
+                      <strong style="color:var(--orange);font-size:24px">
+                        1
+                      </strong>
+                      <small class="muted">
+                        Menunggu
+                      </small>
+                    </div>
+                  </div>
+                  <div class="top-gap">
+                    <strong class="small">
+                      Pembagian Sumber
+                    </strong>
+                    <p class="small muted">
+                      Kaffah Welding &mdash; 2 bahan
+                    </p>
+                    <div class="progress-track">
+                      <div class="progress-value" style="width:67%;background:var(--orange)">
+                      </div>
+                    </div>
+                    <p class="small muted">
+                      Dibawa klien &mdash; 1 bahan
+                    </p>
+                    <div class="progress-track">
+                      <div class="progress-value" style="width:33%;background:#8fa8c8">
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </section>
+            <section class="card detail-panel tab-panel" data-panel="tahapan" hidden="">
+              <div class="split-panel">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Alur Pengerjaan
+                    </h2>
+                  </div>
+                  <div class="timeline">
+                    <div class="timeline-item">
+                      <span class="timeline-marker"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7.5"/></svg></span>
+                      <div>
+                        <strong>
+                          Persiapan
+                        </strong>
+                        <small>
+                          Pengukuran lokasi dan persiapan bahan &middot; 10 Nov 2026
+                        </small>
+                      </div>
+                      <span class="badge green">
+                        Selesai
+                      </span>
+                    </div>
+                    <div class="timeline-item">
+                      <span class="timeline-marker"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.2 4.2L19 7.5"/></svg></span>
+                      <div>
+                        <strong>
+                          Fabrikasi
+                        </strong>
+                        <small>
+                          Pemotongan dan perakitan rangka pagar &middot; 16 Nov 2026
+                        </small>
+                      </div>
+                      <span class="badge green">
+                        Selesai
+                      </span>
+                    </div>
+                    <div class="timeline-item">
+                      <span class="timeline-marker current"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                      <div>
+                        <strong>
+                          Finishing
+                        </strong>
+                        <small>
+                          Penghalusan dan powder coating &middot; Sedang dikerjakan
+                        </small>
+                      </div>
+                      <span class="badge orange">
+                        Berlangsung
+                      </span>
+                    </div>
+                    <div class="timeline-item">
+                      <span class="timeline-marker pending"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                      <div>
+                        <strong>
+                          QC &amp; Serah Terima
+                        </strong>
+                        <small>
+                          Pemeriksaan akhir dan penyerahan hasil pekerjaan
+                        </small>
+                      </div>
+                      <span class="badge gray">
+                        Menunggu
+                      </span>
+                    </div>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Ringkasan Progres
+                    </h2>
+                    <span class="badge green">
+                      Dalam proses
+                    </span>
+                  </div>
+                  <strong style="font-size:45px">
+                    92%
+                  </strong>
+                  <div class="progress-track" style="margin:12px 0">
+                    <div class="progress-value" style="width:92%">
+                    </div>
+                  </div>
+                  <p class="muted small">
+                    Tahap finishing sedang berjalan. Tahap QC akan dimulai setelah pekerjaan selesai.
+                  </p>
+                </section>
+              </div>
+            </section>
+            <section class="card detail-panel tab-panel" data-panel="qc" hidden="">
+              <div class="split-panel">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Daftar Pemeriksaan
+                    </h2>
+                    <span class="badge gray">
+                      3 pemeriksaan
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Jenis Pemeriksaan
+                    </strong>
+                    <strong>
+                    </strong>
+                    <strong class="status">
+                      Hasil
+                    </strong>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Pemeriksaan hasil las
+                    </strong>
+                    <span class="muted small">
+                      Sambungan dan kekuatan las
+                    </span>
+                    <span class="status">
+                      Lolos
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Pemeriksaan dimensi
+                    </strong>
+                    <span class="muted small">
+                      Ukuran sesuai gambar kerja
+                    </span>
+                    <span class="status">
+                      Sesuai
+                    </span>
+                  </div>
+                  <div class="material-row">
+                    <strong>
+                      Pemeriksaan akhir
+                    </strong>
+                    <span class="muted small">
+                      Dilakukan setelah finishing selesai
+                    </span>
+                    <span class="status" style="color:#8293aa">
+                      Menunggu
+                    </span>
+                  </div>
+                  <div class="card top-gap" style="background:#f5f8fc;border:0;padding:16px">
+                    <strong class="small">
+                      Pemeriksaan akhir
+                    </strong>
+                    <p class="muted small">
+                      Pemeriksaan akhir menunggu proses finishing selesai sebelum dapat dilakukan.
+                    </p>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Ringkasan QC
+                    </h2>
+                    <span class="badge green">
+                      2 dari 3 lolos
+                    </span>
+                  </div>
+                  <strong style="font-size:43px">
+                    67%
+                  </strong>
+                  <p class="muted small">
+                    Pemeriksaan telah memenuhi
+                  </p>
+                  <div class="progress-track">
+                    <div class="progress-value" style="width:67%">
+                    </div>
+                  </div>
+                  <div class="top-gap">
+                    <p class="small">
+                      Hasil las
+                      <b style="float:right;color:var(--green)">
+                        Lolos
+                      </b>
+                    </p>
+                    <p class="small">
+                      Dimensi
+                      <b style="float:right;color:var(--green)">
+                        Sesuai
+                      </b>
+                    </p>
+                    <p class="small">
+                      Pemeriksaan akhir
+                      <b style="float:right;color:#8293aa">
+                        Menunggu
+                      </b>
+                    </p>
+                  </div>
+                  <div class="card top-gap" style="background:#fff6f1;border:0;padding:15px">
+                    <strong class="small">
+                      Status pemeriksaan
+                    </strong>
+                    <p class="muted small">
+                      Pemeriksaan akhir menunggu finishing selesai.
+                    </p>
+                  </div>
+                </section>
+              </div>
+            </section>
+            <section class="card detail-panel tab-panel" data-panel="dokumentasi" hidden="">
+              <div class="card-title">
+                <h2>
+                  Dokumentasi Proyek
+                </h2>
+                <a href="../dokumentasi-revisi/dokumentasi-revisi.html">
+                  Buka halaman dokumentasi &rarr;
+                </a>
+              </div>
+              <div class="photo-grid">
+                <div class="photo-card">
+                  <img alt="Area pagar" src="../assets/images/project-gate.jpg"/>
+                  <strong>
+                    Area pagar
+                  </strong>
+                  <small>
+                    22 November 2026
+                  </small>
+                </div>
+                <div class="photo-card">
+                  <img alt="Proses fabrikasi" src="../assets/images/project-house.jpg"/>
+                  <strong>
+                    Proses fabrikasi
+                  </strong>
+                  <small>
+                    21 November 2026
+                  </small>
+                </div>
+                <div class="photo-card">
+                  <img alt="Hasil finishing" src="../assets/images/project-finish.jpg"/>
+                  <strong>
+                    Hasil finishing
+                  </strong>
+                  <small>
+                    20 November 2026
+                  </small>
+                </div>
+              </div>
+            </section>
+            <section class="card detail-panel tab-panel" data-panel="pengiriman" hidden="">
+              <div class="split-panel">
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Informasi Pengiriman
+                    </h2>
+                    <span class="badge gray">
+                      Belum dijadwalkan
+                    </span>
+                  </div>
+                  <div class="info-grid">
+                    <div class="info-field">
+                      <label>
+                        Jadwal Pengiriman
+                      </label>
+                      <strong>
+                        Menunggu konfirmasi QC akhir
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Alamat Tujuan
+                      </label>
+                      <strong>
+                        PT. Indah Jaya &middot; Surabaya
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Kendaraan
+                      </label>
+                      <strong>
+                        Ditentukan setelah jadwal disetujui
+                      </strong>
+                    </div>
+                    <div class="info-field">
+                      <label>
+                        Penerima
+                      </label>
+                      <strong>
+                        Menunggu konfirmasi klien
+                      </strong>
+                    </div>
+                  </div>
+                </section>
+                <section>
+                  <div class="card-title">
+                    <h2>
+                      Serah Terima
+                    </h2>
+                  </div>
+                  <p class="muted small">
+                    Proses serah terima akan dijadwalkan setelah pekerjaan melewati pemeriksaan kualitas akhir.
+                  </p>
+                  <span class="badge gray">
+                    Menunggu penyelesaian QC
+                  </span>
+                </section>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="detail-proyek.js" defer></script>
+  </body>
+</html>

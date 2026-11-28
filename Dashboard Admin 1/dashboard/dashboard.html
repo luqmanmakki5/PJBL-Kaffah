@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f4f6fb" name="theme-color"/>
+  <title>Dashboard | Kaffah Welding</title>
+  <link href="../assets/css/global.css" rel="stylesheet"/>
+  <link href="dashboard.css" rel="stylesheet"/>
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside aria-label="Navigasi utama" class="sidebar">
+      <a aria-label="Kaffah Welding Dashboard" class="brand" href="../dashboard/dashboard.html">
+        <img alt="Kaffah Welding" src="../assets/logo.png"/>
+      </a>
+      <div class="nav-label">MENU UTAMA</div>
+      <nav class="main-nav">
+        <a class="nav-link active" href="../dashboard/dashboard.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.15"/><rect x="14" y="3" width="7" height="7" rx="1.15"/><rect x="3" y="14" width="7" height="7" rx="1.15"/><rect x="14" y="14" width="7" height="7" rx="1.15"/></svg>
+          </span>
+          <span>Dashboard</span>
+        </a>
+        <a class="nav-link" href="../progres-proyek/progres-proyek.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20.5V14h4.3v6.5M9.8 20.5V10h4.3v10.5M16.5 20.5V5h4.3v15.5"/><path d="m3 9 6.1-3.8 4.1 1.1L21 2.8"/></svg>
+          </span>
+          <span>Progres Proyek</span>
+        </a>
+        <a class="nav-link" href="../alokasi-welder/alokasi-welder.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span>Alokasi Welder &amp; Tag</span>
+        </a>
+        <a class="nav-link" href="../qc-inspeksi/qc-inspeksi.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.7 12.2 2.2 2.2 4.5-4.7"/></svg>
+          </span>
+          <span>QC &amp; Inspeksi</span>
+        </a>
+        <a class="nav-link" href="../rab-keuangan/rab-keuangan.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="1.8"/><path d="M3 8.5h18"/><path d="M15.1 13.2h5.2v4h-5.2a2 2 0 0 1 0-4Z"/><path d="M7 6.4h.01"/></svg>
+          </span>
+          <span>RAB &amp; Keuangan</span>
+        </a>
+        <a class="nav-link" href="../arsip-laporan/arsip-laporan.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/><path d="M14 2.5v6h6M8 13h8M8 17h8"/></svg>
+          </span>
+          <span>Arsip &amp; Laporan</span>
+        </a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <a class="sidebar-user" href="../pengaturan-akun/pengaturan-akun.html">
+        <span class="user-photo">
+          <img alt="" src="../assets/avatar.jpg"/>
+        </span>
+        <span>
+          <span class="user-name">Budi Santoso</span>
+          <span class="user-role">Manajer Proyek</span>
+        </span>
+        <span class="user-caret" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+      </a>
+      <a href="../../kaffah-auth/auth.html" class="logout-button">
+        <span aria-hidden="true" class="logout-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21H10"/>
+            <path d="M13 8l5 4-5 4M18 12H8"/>
+          </svg>
+        </span>
+        Logout
+      </a>
+    </aside>
+    <div class="mobile-backdrop"></div>
+    <div class="main-area">
+      <header class="topbar">
+        <button aria-label="Buka menu" class="icon-button" data-menu-toggle="" type="button">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <div class="top-actions">
+          <div class="notification-area">
+            <button aria-controls="notificationPopover" aria-expanded="false" aria-label="Buka notifikasi" class="icon-button notification-link" data-notification-toggle="" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path>
+              </svg>
+              <span class="notification-dot"></span>
+            </button>
+            <section aria-label="Notifikasi terbaru" class="notification-popover" data-notification-popover="" hidden="" id="notificationPopover">
+              <div class="notification-popover-head">
+                <h2>Notifikasi</h2>
+                <span class="notification-unread-count">3 baru</span>
+              </div>
+              <p class="notification-date">HARI INI &middot; 21 NOVEMBER 2026</p>
+              <a class="notification-preview preview-orange" href="../qc-inspeksi/qc-inspeksi.html">
+                <span class="preview-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 19H3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+                <span>
+                  <b>Hasil QC perlu perbaikan</b>
+                  <small>Rangka Kanopi Baja WF 150 memerlukan tindak lanjut pada hasil pemeriksaan las.</small>
+                  <em>09.42 &middot; QC &amp; Inspeksi</em>
+                </span>
+              </a>
+              <a class="notification-preview preview-blue" href="../progres-proyek/progres-proyek.html">
+                <span class="preview-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></span>
+                <span>
+                  <b>Progres proyek diperbarui</b>
+                  <small>Pagar Besi Hollow 4x4 Minimalis berubah dari 75% menjadi 92%.</small>
+                  <em>09.15 &middot; Progres Proyek</em>
+                </span>
+              </a>
+              <a class="notification-preview" href="../alokasi-welder/alokasi-welder.html">
+                <span class="preview-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+                <span>
+                  <b>Penugasan tim berhasil dibuat</b>
+                  <small>Tim A ditugaskan untuk proyek Railing Tangga Spiral Stainless.</small>
+                  <em>08.40 &middot; Alokasi Welder &amp; Tag</em>
+                </span>
+              </a>
+              <p class="notification-date yesterday">KEMARIN</p>
+              <a class="notification-preview compact-preview" href="../rab-keuangan/rab-keuangan.html">
+                <span class="preview-icon preview-green"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+                <span>
+                  <b>Pembayaran DP telah dicatat</b>
+                  <em>15.30 &middot; RAB &amp; Keuangan</em>
+                </span>
+              </a>
+              <a class="notification-view-all" href="../notifikasi/notifikasi.html">Lihat Semua Notifikasi</a>
+            </section>
+          </div>
+          <a aria-label="Buka Pengaturan Akun" class="top-avatar" href="../pengaturan-akun/pengaturan-akun.html">B</a>
+        </div>
+      </header>
+      <main class="page-content">
+        <section class="dash-hero">
+          <div>
+            <h1>Dashboard</h1>
+            <h2>Selamat datang, Budi Santoso!</h2>
+            <p>Berikut ringkasan aktivitas proyek Kaffah Welding hari ini.</p>
+            <span class="hero-rule"></span>
+          </div>
+        </section>
+
+        <section class="stat-grid">
+          <article class="stat-card stat-blue">
+            <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H10l2 2h7.5A1.5 1.5 0 0 1 21 8.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/><path d="M3.5 8H21"/></svg></span>
+            <div>
+              <p>Total Proyek</p>
+              <strong>12</strong>
+              <small>&uarr; +1 dari bulan lalu</small>
+            </div>
+          </article>
+          <article class="stat-card stat-orange">
+            <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z" fill="currentColor" stroke="none"/></svg></span>
+            <div>
+              <p>Proyek Berjalan</p>
+              <strong>7</strong>
+              <small>&uarr; +1 dari bulan lalu</small>
+            </div>
+          </article>
+          <article class="stat-card stat-green">
+            <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m7.8 12.2 2.8 2.8 5.8-6"/></svg></span>
+            <div>
+              <p>Proyek Selesai</p>
+              <strong>4</strong>
+              <small>&uarr; +0 dari bulan lalu</small>
+            </div>
+          </article>
+          <article class="stat-card stat-red">
+            <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <div>
+              <p>Proyek Tertunda</p>
+              <strong>1</strong>
+              <small><svg class="ui-icon ui-icon-small" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></svg> -1 dari bulan lalu</small>
+            </div>
+          </article>
+        </section>
+
+        <section class="dash-analytics">
+          <article class="card chart-card">
+            <div class="section-head">
+              <h2 class="card-title"><span class="heading-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5V14h4v6.5M10 20.5V10h4v10.5M17 20.5V5h4v15.5"/><path d="m3 9 6-4 4 1 8-4"/></svg></span>Perkembangan Progres</h2>
+              <div class="range-tabs">
+                <button class="active" data-range="30">30 Hari</button>
+                <button data-range="7">7 Hari</button>
+                <button data-range="90">3 Bulan</button>
+                <button data-range="365">1 Tahun</button>
+              </div>
+            </div>
+            <div class="chart-area">
+              <div class="y-labels">
+                <span>100%</span>
+                <span>75%</span>
+                <span>50%</span>
+                <span>25%</span>
+                <span>0%</span>
+              </div>
+              <svg aria-label="Grafik progres meningkat dari 30 persen menjadi 78 persen" class="line-chart" role="img" viewBox="0 0 640 190">
+                <defs>
+                  <lineargradient id="fillChart" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0" stop-color="#ff5b12" stop-opacity=".22"></stop>
+                    <stop offset="1" stop-color="#ff5b12" stop-opacity=".02"></stop>
+                  </lineargradient>
+                </defs>
+                <g class="chart-grid">
+                  <path d="M0 10H640M0 52H640M0 94H640M0 136H640M0 178H640"></path>
+                  <path d="M0 10V178M160 10V178M320 10V178M480 10V178M640 10V178"></path>
+                </g>
+                <path class="chart-fill" d="M0 126 L80 107 L160 102 L240 82 L320 77 L400 73 L480 61 L560 52 L640 40 L640 178 L0 178Z"></path>
+                <path class="chart-line" d="M0 126 L80 107 L160 102 L240 82 L320 77 L400 73 L480 61 L560 52 L640 40"></path>
+                <g class="chart-points">
+                  <circle cx="0" cy="126" r="4"></circle>
+                  <circle cx="80" cy="107" r="4"></circle>
+                  <circle cx="160" cy="102" r="4"></circle>
+                  <circle cx="240" cy="82" r="4"></circle>
+                  <circle cx="320" cy="77" r="4"></circle>
+                  <circle cx="400" cy="73" r="4"></circle>
+                  <circle cx="480" cy="61" r="4"></circle>
+                  <circle cx="560" cy="52" r="4"></circle>
+                  <circle cx="640" cy="40" r="6"></circle>
+                </g>
+              </svg>
+              <span class="chart-tag">78.4%</span>
+            </div>
+            <div class="chart-xlabels">
+              <span>1 Okt</span>
+              <span>8 Okt</span>
+              <span>15 Okt</span>
+              <span>22 Okt</span>
+              <span>30 Okt</span>
+            </div>
+          </article>
+          <article class="card summary-card">
+            <h2 class="card-title"><span class="heading-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m7.8 12.2 2.8 2.8 5.8-6"/></svg></span>Ringkasan Progres</h2>
+            <div class="donut-wrap">
+              <div class="donut">
+                <div>
+                  <strong>78.4%</strong>
+                  <small>Rata-rata<br/>Proyek</small>
+                </div>
+              </div>
+              <div class="donut-legend">
+                <p><i class="dot orange"></i>Selesai <b>78.4%</b></p>
+                <p><i class="dot pale"></i>Dalam Proses <b>21.6%</b></p>
+                <p><i class="dot navy"></i>Belum Mulai <b>0.0%</b></p>
+              </div>
+            </div>
+            <div class="info-strip">
+              <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path d="M12 10.5v6M12 7.3h.01" stroke="#fff" stroke-width="2"/></svg></span>
+              <div>
+                <b>Progres meningkat</b>
+                <small>+6.2% dibanding periode sebelumnya</small>
+              </div>
+              <strong class="trend-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></strong>
+            </div>
+          </article>
+        </section>
+
+        <section class="card project-table-card">
+          <div class="section-head">
+            <div>
+              <h2 class="card-title"><span class="heading-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M9 7V4h6v3M3 12h18"/><path d="M10 12v2h4v-2"/></svg></span>Daftar Proyek</h2>
+              <p class="subtext">Ringkasan proyek yang sedang dikelola.</p>
+            </div>
+            <div class="table-tools">
+              <div class="search-wrap">
+                <span class="search-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></span>
+                <input class="searchbox" data-search="#dashboard-projects" placeholder="Cari nama proyek..."/>
+              </div>
+              <button class="btn btn-small" id="filterProject"><svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7Z"/></svg>Filter</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Nama Proyek</th>
+                  <th>Klien</th>
+                  <th>Progres</th>
+                  <th>Status</th>
+                  <th>Deadline</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="dashboard-projects">
+                <tr data-search-item="">
+                  <td>01</td>
+                  <td><b>Pagar Besi Hollow 4x4 minimalis</b></td>
+                  <td>PT. Indah Jaya</td>
+                  <td>
+                    <div class="percent-cell">
+                      92%
+                      <div class="progress-line">
+                        <span class="fill-92"></span>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="badge badge-green">Hampir Selesai</span></td>
+                  <td>30 Okt 2026</td>
+                  <td>
+                    <a class="btn btn-small btn-soft" href="../progres-proyek/progres-proyek.html">
+                      <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>Lihat
+                    </a>
+                  </td>
+                </tr>
+                <tr data-search-item="">
+                  <td>02</td>
+                  <td><b>Rangka Kanopi Baja WF 150</b></td>
+                  <td>CV. Maju Bersama</td>
+                  <td>
+                    <div class="percent-cell">
+                      67%
+                      <div class="progress-line orange">
+                        <span class="fill-67"></span>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="badge badge-orange">Dalam Proses</span></td>
+                  <td>5 Nov 2026</td>
+                  <td>
+                    <a class="btn btn-small btn-soft" href="../progres-proyek/progres-proyek.html">
+                      <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>Lihat
+                    </a>
+                  </td>
+                </tr>
+                <tr data-search-item="">
+                  <td>03</td>
+                  <td><b>Tangki Tekan Pressure Vessel</b></td>
+                  <td>PT. Tirta Abadi</td>
+                  <td>
+                    <div class="percent-cell">
+                      40%
+                      <div class="progress-line navy">
+                        <span class="fill-40"></span>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="badge badge-orange">Dalam Proses</span></td>
+                  <td>12 Nov 2026</td>
+                  <td>
+                    <a class="btn btn-small btn-soft" href="../progres-proyek/progres-proyek.html">
+                      <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>Lihat
+                    </a>
+                  </td>
+                </tr>
+                <tr data-search-item="">
+                  <td>04</td>
+                  <td><b>Pintu Gerbang Laser Cutting</b></td>
+                  <td>Perumahan Griya Asri</td>
+                  <td>
+                    <div class="percent-cell">
+                      100%
+                      <div class="progress-line">
+                        <span class="fill-100"></span>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="badge badge-green">Selesai</span></td>
+                  <td>20 Okt 2026</td>
+                  <td>
+                    <a class="btn btn-small btn-soft" href="../arsip-laporan/arsip-laporan.html">
+                      <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>Lihat
+                    </a>
+                  </td>
+                </tr>
+                <tr data-search-item="">
+                  <td>05</td>
+                  <td><b>Railing Tangga Spiral Stainless</b></td>
+                  <td>Universitas Negeri</td>
+                  <td>
+                    <div class="percent-cell">
+                      20%
+                      <div class="progress-line navy">
+                        <span class="fill-20"></span>
+                      </div>
+                    </div>
+                  </td>
+                  <td><span class="badge badge-muted">Belum Mulai</span></td>
+                  <td>25 Nov 2026</td>
+                  <td>
+                    <a class="btn btn-small btn-soft" href="../progres-proyek/progres-proyek.html">
+                      <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>Lihat
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div aria-live="polite" class="toast" role="status"></div>
+  <script src="../assets/js/global.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

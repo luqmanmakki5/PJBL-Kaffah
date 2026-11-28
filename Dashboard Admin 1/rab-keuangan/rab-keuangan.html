@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f4f6fb" name="theme-color"/>
+  <title>
+   RAB &amp; Keuangan | Kaffah Welding
+  </title>
+  <link href="../assets/css/global.css" rel="stylesheet"/>
+  <link href="rab-keuangan.css" rel="stylesheet"/>
+ </head>
+ <body data-page="rab-keuangan">
+  <div class="app-shell">
+   <aside aria-label="Navigasi utama" class="sidebar">
+    <a aria-label="Kaffah Welding Dashboard" class="brand" href="../dashboard/dashboard.html">
+     <img alt="Kaffah Welding" src="../assets/logo.png"/>
+    </a>
+    <div class="nav-label">
+     MENU UTAMA
+    </div>
+    <nav class="main-nav">
+     <a class="nav-link" href="../dashboard/dashboard.html">
+      <span class="nav-icon">
+       <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.15"/><rect x="14" y="3" width="7" height="7" rx="1.15"/><rect x="3" y="14" width="7" height="7" rx="1.15"/><rect x="14" y="14" width="7" height="7" rx="1.15"/></svg>
+      </span>
+      <span>
+       Dashboard
+      </span>
+     </a>
+     <a class="nav-link" href="../progres-proyek/progres-proyek.html">
+      <span class="nav-icon">
+       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20.5V14h4.3v6.5M9.8 20.5V10h4.3v10.5M16.5 20.5V5h4.3v15.5"/><path d="m3 9 6.1-3.8 4.1 1.1L21 2.8"/></svg>
+      </span>
+      <span>
+       Progres Proyek
+      </span>
+     </a>
+     <a class="nav-link" href="../alokasi-welder/alokasi-welder.html">
+      <span class="nav-icon">
+       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </span>
+      <span>
+       Alokasi Welder &amp; Tag
+      </span>
+     </a>
+     <a class="nav-link" href="../qc-inspeksi/qc-inspeksi.html">
+      <span class="nav-icon">
+       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.7 12.2 2.2 2.2 4.5-4.7"/></svg>
+      </span>
+      <span>
+       QC &amp; Inspeksi
+      </span>
+     </a>
+     <a class="nav-link active" href="../rab-keuangan/rab-keuangan.html">
+      <span class="nav-icon">
+       <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="1.8"/><path d="M3 8.5h18"/><path d="M15.1 13.2h5.2v4h-5.2a2 2 0 0 1 0-4Z"/><path d="M7 6.4h.01"/></svg>
+      </span>
+      <span>
+       RAB &amp; Keuangan
+      </span>
+     </a>
+     <a class="nav-link" href="../arsip-laporan/arsip-laporan.html">
+      <span class="nav-icon">
+       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/><path d="M14 2.5v6h6M8 13h8M8 17h8"/></svg>
+      </span>
+      <span>
+       Arsip &amp; Laporan
+      </span>
+     </a>
+    </nav>
+    <div class="sidebar-spacer">
+    </div>
+    <a class="sidebar-user" href="../pengaturan-akun/pengaturan-akun.html">
+     <span class="user-photo">
+      <img alt="" src="../assets/avatar.jpg"/>
+     </span>
+     <span>
+      <span class="user-name">
+       Budi Santoso
+      </span>
+      <span class="user-role">
+       Manajer Proyek
+      </span>
+     </span>
+     <span class="user-caret" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+    </a>
+    <a href="../../kaffah-auth/auth.html" class="logout-button">
+        <span aria-hidden="true" class="logout-icon">
+            <svg viewBox="0 0 24 24">
+            <path d="M10 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21H10"/>
+            <path d="M13 8l5 4-5 4M18 12H8"/>
+            </svg>
+        </span>
+        Logout
+    </a>
+   </aside>
+   <div class="mobile-backdrop">
+   </div>
+   <div class="main-area">
+    <header class="topbar">
+     <button aria-label="Buka menu" class="icon-button" data-menu-toggle="" type="button">
+      <svg viewBox="0 0 24 24">
+       <path d="M4 6h16M4 12h16M4 18h16">
+       </path>
+      </svg>
+     </button>
+     <div class="top-actions">
+      <div class="notification-area">
+       <button aria-controls="notificationPopover" aria-expanded="false" aria-label="Buka notifikasi" class="icon-button notification-link" data-notification-toggle="" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+         <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4">
+         </path>
+        </svg>
+        <span class="notification-dot">
+        </span>
+       </button>
+       <section aria-label="Notifikasi terbaru" class="notification-popover" data-notification-popover="" hidden="" id="notificationPopover">
+        <div class="notification-popover-head">
+         <h2>
+          Notifikasi
+         </h2>
+         <span class="notification-unread-count">
+          3 baru
+         </span>
+        </div>
+        <p class="notification-date">
+         HARI INI &middot; 21 NOVEMBER 2026
+        </p>
+        <a class="notification-preview preview-orange" href="../qc-inspeksi/qc-inspeksi.html">
+         <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 21 19H3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+         <span>
+          <b>
+           Hasil QC perlu perbaikan
+          </b>
+          <small>
+           Rangka Kanopi Baja WF 150 memerlukan tindak lanjut pada hasil pemeriksaan las.
+          </small>
+          <em>
+           09.42 &middot; QC &amp; Inspeksi
+          </em>
+         </span>
+        </a>
+        <a class="notification-preview preview-blue" href="../progres-proyek/progres-proyek.html">
+         <span class="preview-icon">
+          <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg>
+         </span>
+         <span>
+          <b>
+           Progres proyek diperbarui
+          </b>
+          <small>
+           Pagar Besi Hollow 4x4 Minimalis berubah dari 75% menjadi 92%.
+          </small>
+          <em>
+           09.15 &middot; Progres Proyek
+          </em>
+         </span>
+        </a>
+        <a class="notification-preview" href="../alokasi-welder/alokasi-welder.html">
+         <span class="preview-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+         <span>
+          <b>
+           Penugasan tim berhasil dibuat
+          </b>
+          <small>
+           Tim A ditugaskan untuk proyek Railing Tangga Spiral Stainless.
+          </small>
+          <em>
+           08.40 &middot; Alokasi Welder &amp; Tag
+          </em>
+         </span>
+        </a>
+        <p class="notification-date yesterday">
+         KEMARIN
+        </p>
+        <a class="notification-preview compact-preview" href="../rab-keuangan/rab-keuangan.html">
+         <span class="preview-icon preview-green"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+         <span>
+          <b>
+           Pembayaran DP telah dicatat
+          </b>
+          <em>
+           15.30 &middot; RAB &amp; Keuangan
+          </em>
+         </span>
+        </a>
+        <a class="notification-view-all" href="../notifikasi/notifikasi.html">
+         Lihat Semua Notifikasi
+        </a>
+       </section>
+      </div>
+      <a aria-label="Buka Pengaturan Akun" class="top-avatar" href="../pengaturan-akun/pengaturan-akun.html">B</a>
+     </div>
+    </header>
+    <main class="page-content">
+     <div class="page-heading">
+      <div>
+       <h1>
+        RAB &amp; Keuangan
+       </h1>
+       <p>
+        Kelola anggaran, pembayaran klien, dan realisasi biaya setiap proyek.
+       </p>
+      </div>
+      <div class="page-actions">
+       <div class="field project-select">
+        <label>
+         Proyek Aktif
+        </label>
+        <select id="rabProject">
+         <option>
+          Pagar Besi Hollow 4x4 &middot; KW-024
+         </option>
+         <option>
+          Rangka Kanopi Baja WF 150 &middot; KW-023
+         </option>
+         <option>
+          Tangki Tekan Pressure Vessel &middot; KW-022
+         </option>
+        </select>
+       </div>
+       <button class="btn" id="downloadRAB">
+         Unduh PDF
+       </button>
+       <button class="btn btn-primary" data-open-dialog="rabDialog">
+        <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Buat RAB
+       </button>
+      </div>
+     </div>
+     <div class="finance-grid">
+      <section class="card budget-card">
+       <div class="section-head">
+        <div>
+         <h2 class="card-title">
+          Rincian Rencana Anggaran Biaya
+         </h2>
+         <p class="subtext">
+          RAB-024 &middot; Pagar Besi Hollow 4x4 Minimalis
+         </p>
+        </div>
+        <span class="badge badge-orange">
+         Disetujui klien
+        </span>
+       </div>
+       <div class="table-wrap">
+        <table>
+         <thead>
+          <tr>
+           <th>
+            No
+           </th>
+           <th>
+            Uraian Kebutuhan
+           </th>
+           <th>
+            Volume
+           </th>
+           <th>
+            Sat.
+           </th>
+           <th>
+            Harga Satuan
+           </th>
+           <th>
+            Jumlah
+           </th>
+          </tr>
+         </thead>
+         <tbody>
+          <tr>
+           <td>
+            01
+           </td>
+           <td>
+            <b>
+             Besi hollow 4x4
+            </b>
+           </td>
+           <td>
+            42
+           </td>
+           <td>
+            Batang
+           </td>
+           <td>
+            Rp120.000
+           </td>
+           <td>
+            <b>
+             Rp5.040.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            02
+           </td>
+           <td>
+            <b>
+             Plat sambung &amp; aksesoris
+            </b>
+           </td>
+           <td>
+            18
+           </td>
+           <td>
+            Lembar
+           </td>
+           <td>
+            Rp35.000
+           </td>
+           <td>
+            <b>
+             Rp630.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            03
+           </td>
+           <td>
+            <b>
+             Elektroda las
+            </b>
+           </td>
+           <td>
+            12
+           </td>
+           <td>
+            Kg
+           </td>
+           <td>
+            Rp48.000
+           </td>
+           <td>
+            <b>
+             Rp576.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            04
+           </td>
+           <td>
+            <b>
+             Finishing powder coating
+            </b>
+           </td>
+           <td>
+            28
+           </td>
+           <td>
+            m&sup2;
+           </td>
+           <td>
+            Rp85.000
+           </td>
+           <td>
+            <b>
+             Rp2.380.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            05
+           </td>
+           <td>
+            <b>
+             Tenaga kerja welder &amp; helper
+            </b>
+           </td>
+           <td>
+            5
+           </td>
+           <td>
+            Hari
+           </td>
+           <td>
+            Rp250.000
+           </td>
+           <td>
+            <b>
+             Rp1.250.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            06
+           </td>
+           <td>
+            <b>
+             Transportasi &amp; instalasi
+            </b>
+           </td>
+           <td>
+            1
+           </td>
+           <td>
+            Paket
+           </td>
+           <td>
+            Rp450.000
+           </td>
+           <td>
+            <b>
+             Rp450.000
+            </b>
+           </td>
+          </tr>
+         </tbody>
+        </table>
+       </div>
+       <div class="subtotal">
+        <span>
+         Subtotal
+        </span>
+        <b>
+         Rp10.326.000
+        </b>
+        <span>
+         Cadangan &amp; biaya operasional (10%)
+        </span>
+        <b>
+         Rp1.032.600
+        </b>
+       </div>
+      </section>
+      <aside class="card budget-summary">
+       <h2 class="card-title">
+        Ringkasan Anggaran
+       </h2>
+       <span class="tiny-label">
+        Total RAB Disetujui
+       </span>
+       <strong class="big-money">
+        Rp11.358.600
+       </strong>
+       <div class="progress-line">
+        <span class="fill-69">
+        </span>
+       </div>
+       <div class="detail-line">
+        <span>
+         Realisasi biaya
+        </span>
+        <b>
+         Rp7.850.000 &middot; 69%
+        </b>
+       </div>
+       <div class="detail-line">
+        <span>
+         Sisa anggaran
+        </span>
+        <b class="green-text">
+         Rp3.508.600
+        </b>
+       </div>
+       <div class="divider">
+       </div>
+       <h3>
+        Pembayaran Klien
+       </h3>
+       <div class="payment-box">
+        <span>
+         Down Payment (50%)
+        </span>
+        <b>
+         Rp5.679.300
+        </b>
+        <div class="progress-line">
+         <span class="fill-50">
+         </span>
+        </div>
+       </div>
+       <div class="detail-line">
+        <span>
+         DP diterima
+        </span>
+        <b class="green-text">
+         Rp5.679.300
+        </b>
+       </div>
+       <div class="detail-line">
+        <span>
+         Sisa pembayaran
+        </span>
+        <b>
+         Rp5.679.300
+        </b>
+       </div>
+       <button class="btn btn-soft full-btn" data-open-dialog="paymentDialog">
+        Lihat Rincian Pembayaran &rarr;
+       </button>
+      </aside>
+      <section class="card expenses-card">
+       <div class="section-head">
+        <div>
+         <h2 class="card-title">
+          Realisasi Pengeluaran
+         </h2>
+         <p class="subtext">
+          Catatan biaya yang sudah dikeluarkan untuk proyek ini.
+         </p>
+        </div>
+        <button class="btn btn-primary" data-open-dialog="expenseDialog">
+         <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Catat Pengeluaran
+        </button>
+       </div>
+       <div class="table-wrap">
+        <table>
+         <thead>
+          <tr>
+           <th>
+            Tanggal
+           </th>
+           <th>
+            Keterangan
+           </th>
+           <th>
+            Kategori
+           </th>
+           <th>
+            Nominal
+           </th>
+          </tr>
+         </thead>
+         <tbody>
+          <tr>
+           <td>
+            18 Nov 2026
+           </td>
+           <td>
+            <b>
+             Pembelian besi hollow
+            </b>
+           </td>
+           <td class="muted">
+            Material
+           </td>
+           <td>
+            <b>
+             Rp4.200.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            19 Nov 2026
+           </td>
+           <td>
+            <b>
+             Elektroda &amp; perlengkapan las
+            </b>
+           </td>
+           <td class="muted">
+            Material
+           </td>
+           <td>
+            <b>
+             Rp680.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            20 Nov 2026
+           </td>
+           <td>
+            <b>
+             Upah tenaga kerja
+            </b>
+           </td>
+           <td class="muted">
+            Tenaga kerja
+           </td>
+           <td>
+            <b>
+             Rp2.500.000
+            </b>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            21 Nov 2026
+           </td>
+           <td>
+            <b>
+             Transportasi &amp; konsumsi
+            </b>
+           </td>
+           <td class="muted">
+            Operasional
+           </td>
+           <td>
+            <b>
+             Rp470.000
+            </b>
+           </td>
+          </tr>
+         </tbody>
+        </table>
+       </div>
+       <div class="expenses-total">
+        <div>
+         <span>
+          Total pengeluaran tercatat
+         </span>
+         <small>
+          Terakhir diperbarui 21 November 2026
+         </small>
+        </div>
+        <strong>
+         Rp7.850.000
+        </strong>
+       </div>
+      </section>
+      <aside class="card payment-schedule">
+       <h2 class="card-title">
+        Jadwal Pembayaran
+       </h2>
+       <p class="subtext">
+        Pantau tagihan dan pembayaran klien.
+       </p>
+       <div class="payment-step done">
+        <i>
+         <svg class="ui-icon ui-icon-small" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+        </i>
+        <div>
+         <b>
+          Down Payment (DP)
+         </b>
+         <small>
+          10 November 2026 &middot; Sudah diterima
+         </small>
+         <strong>
+          Rp5.679.300
+         </strong>
+        </div>
+       </div>
+       <div class="payment-step">
+        <i>
+        </i>
+        <div>
+         <b>
+          Pelunasan
+         </b>
+         <small>
+          Target 30 November 2026
+         </small>
+         <strong>
+          Rp5.679.300
+         </strong>
+         <span class="badge badge-orange">
+          Menunggu pembayaran
+         </span>
+        </div>
+       </div>
+       <div class="divider">
+       </div>
+       <span class="tiny-label">
+        Status Pembayaran
+       </span>
+       <div class="status-payment">
+        <b>
+         DP diterima &middot; Pelunasan menunggu
+        </b>
+        <strong>
+         50%
+        </strong>
+       </div>
+      </aside>
+     </div>
+     <p class="subtext footnote">
+      Contoh data RAB dan transaksi. Nilai aktual mengikuti data proyek yang tercatat di sistem.
+     </p>
+     <dialog class="wide-modal rab-modal" id="rabDialog">
+      <div class="modal-head">
+       <div class="modal-title-row">
+        <span class="modal-title-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 6h8M8 11h1M12 11h1M16 11h.01M8 15h1M12 15h1M16 15h.01M8 19h1M12 19h1M16 19h.01"/></svg></span>
+        <div>
+         <h2>
+          Buat RAB Baru
+         </h2>
+         <p class="subtext">
+          Susun rincian kebutuhan dan estimasi biaya untuk proyek.
+         </p>
+        </div>
+       </div>
+       <button aria-label="Tutup" class="close-button" data-close-dialog="">
+        &times;
+       </button>
+      </div>
+      <div class="modal-body">
+       <form class="modal-form" data-demo-form="" data-success="RAB berhasil disimpan sebagai draft." novalidate="">
+        <div class="modal-split">
+         <div>
+          <h3 class="modal-section-title">
+           Informasi RAB
+          </h3>
+          <div class="field">
+           <label>
+            Pilih Proyek *
+           </label>
+           <select required="">
+            <option>
+             Pagar Besi Hollow 4x4 Minimalis &middot; KW-024
+            </option>
+            <option>
+             Rangka Kanopi Baja WF 150 &middot; KW-023
+            </option>
+           </select>
+          </div>
+          <div class="field-grid">
+           <div class="field">
+            <label>
+             Nama RAB *
+            </label>
+            <input required="" value="RAB Pagar Besi Hollow 4x4"/>
+           </div>
+           <div class="field">
+            <label>
+             Tanggal Penyusunan
+            </label>
+            <input type="date" value="2026-11-21"/>
+           </div>
+          </div>
+          <div class="divider">
+          </div>
+          <h3 class="modal-section-title">
+           Rincian Material &amp; Pekerjaan
+          </h3>
+          <p class="subtext">
+           Masukkan kebutuhan, volume, satuan, dan harga satuan.
+          </p>
+          <div class="modal-table rab-items">
+           <table>
+            <thead>
+             <tr>
+              <th>
+               Uraian
+              </th>
+              <th>
+               Volume
+              </th>
+              <th>
+               Satuan
+              </th>
+              <th>
+               Harga Satuan
+              </th>
+             </tr>
+            </thead>
+            <tbody>
+             <tr>
+              <td>
+               <b>
+                Besi hollow 4x4
+               </b>
+              </td>
+              <td>
+               42
+              </td>
+              <td>
+               Batang
+              </td>
+              <td>
+               Rp120.000
+              </td>
+             </tr>
+             <tr>
+              <td>
+               <b>
+                Plat sambung &amp; aksesoris
+               </b>
+              </td>
+              <td>
+               18
+              </td>
+              <td>
+               Lembar
+              </td>
+              <td>
+               Rp35.000
+              </td>
+             </tr>
+             <tr>
+              <td>
+               <b>
+                Elektroda las
+               </b>
+              </td>
+              <td>
+               12
+              </td>
+              <td>
+               Kg
+              </td>
+              <td>
+               Rp48.000
+              </td>
+             </tr>
+             <tr>
+              <td>
+               <b>
+                Finishing powder coating
+               </b>
+              </td>
+              <td>
+               28
+              </td>
+              <td>
+               m&sup2;
+              </td>
+              <td>
+               Rp85.000
+              </td>
+             </tr>
+            </tbody>
+           </table>
+          </div>
+          <button class="btn btn-soft full-btn" data-add-rab-row="" type="button">
+           <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Tambah baris item
+          </button>
+          <div class="divider">
+          </div>
+          <h3 class="modal-section-title">
+           Biaya Tambahan
+          </h3>
+          <div class="field-grid">
+           <div class="field">
+            <label>
+             Tenaga Kerja
+            </label>
+            <input value="Rp1.250.000"/>
+           </div>
+           <div class="field">
+            <label>
+             Operasional &amp; Transportasi
+            </label>
+            <input value="Rp450.000"/>
+           </div>
+          </div>
+          <div class="field">
+           <label>
+            Catatan (Opsional)
+           </label>
+           <textarea placeholder="Tambahkan keterangan atau catatan untuk RAB ini..."></textarea>
+          </div>
+         </div>
+         <aside class="modal-summary">
+          <h3>
+           Ringkasan Anggaran
+          </h3>
+          <p class="modal-helper">
+           Perkiraan total berdasarkan item di atas
+          </p>
+          <div class="divider">
+          </div>
+          <div class="detail-line">
+           <span>
+            Subtotal material &amp; pekerjaan
+           </span>
+           <b>
+            Rp8.626.000
+           </b>
+          </div>
+          <div class="detail-line">
+           <span>
+            Tenaga kerja
+           </span>
+           <b>
+            Rp1.250.000
+           </b>
+          </div>
+          <div class="detail-line">
+           <span>
+            Operasional
+           </span>
+           <b>
+            Rp450.000
+           </b>
+          </div>
+          <div class="detail-line">
+           <span>
+            Cadangan biaya (10%)
+           </span>
+           <b>
+            Rp1.032.600
+           </b>
+          </div>
+          <div class="summary-total">
+           <small>
+            TOTAL ESTIMASI RAB
+           </small>
+           <b>
+            Rp11.358.600
+           </b>
+           <span class="modal-helper">
+            Nilai dapat berubah setelah finalisasi item.
+           </span>
+          </div>
+          <h3 style="margin-top:18px">
+           Alur Persetujuan
+          </h3>
+          <div class="history-line">
+           <i>
+           </i>
+           <div>
+            <b>
+             Simpan sebagai draft
+            </b>
+            <small>
+             RAB dapat diperiksa sebelum dikirim.
+            </small>
+           </div>
+          </div>
+          <div class="history-line">
+           <i>
+           </i>
+           <div>
+            <b>
+             Kirim ke klien
+            </b>
+            <small>
+             Menunggu persetujuan klien.
+            </small>
+           </div>
+          </div>
+          <div class="divider">
+          </div>
+          <h3>
+           Catatan
+          </h3>
+          <p class="modal-helper">
+           Pastikan volume, satuan, dan harga sudah sesuai dengan kebutuhan proyek. Semua nilai dalam Rupiah (IDR).
+          </p>
+         </aside>
+        </div>
+        <div class="modal-foot">
+         <span class="modal-footer-note">
+          * Kolom bertanda bintang wajib diisi.
+         </span>
+         <button class="btn" data-close-dialog="" type="button">
+          Batal
+         </button>
+         <button class="btn btn-soft" data-rab-draft="" type="button">
+          Simpan Draft
+         </button>
+         <button class="btn btn-primary">
+          Kirim Persetujuan
+         </button>
+        </div>
+       </form>
+      </div>
+     </dialog>
+     <dialog class="expense-modal" id="expenseDialog">
+      <div class="modal-head">
+       <div class="modal-title-row">
+        <span class="modal-title-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18M15 14h3"/></svg></span>
+        <div>
+         <h2>
+          Catat Pengeluaran
+         </h2>
+         <p class="subtext">
+          Catat biaya yang sudah dikeluarkan untuk proyek.
+         </p>
+        </div>
+       </div>
+       <button aria-label="Tutup" class="close-button" data-close-dialog="">
+        &times;
+       </button>
+      </div>
+      <div class="modal-body">
+       <form class="modal-form" data-demo-form="" data-success="Pengeluaran berhasil dicatat." novalidate="">
+        <h3 class="modal-section-title">
+         Informasi Transaksi
+        </h3>
+        <div class="field">
+         <label>
+          Proyek *
+         </label>
+         <select required="">
+          <option>
+           Pagar Besi Hollow 4x4 Minimalis &middot; KW-024
+          </option>
+          <option>
+           Rangka Kanopi Baja WF 150 &middot; KW-023
+          </option>
+         </select>
+        </div>
+        <div class="expense-amount-box">
+         <label>
+          Nominal Pengeluaran *
+         </label>
+         <div>
+          <span>
+           Rp
+          </span>
+          <input min="1" required="" type="number" value="2500000"/>
+         </div>
+         <small>
+          Masukkan nominal dalam Rupiah
+         </small>
+        </div>
+        <div class="field-grid">
+         <div class="field">
+          <label>
+           Tanggal Transaksi *
+          </label>
+          <input required="" type="date" value="2026-11-21"/>
+         </div>
+         <div class="field">
+          <label>
+           Kategori *
+          </label>
+          <select required="">
+           <option>
+            Tenaga kerja
+           </option>
+           <option>
+            Material
+           </option>
+           <option>
+            Operasional
+           </option>
+          </select>
+         </div>
+        </div>
+        <div class="field">
+         <label>
+          Keterangan Pengeluaran *
+         </label>
+         <input required="" value="Pembayaran upah welder untuk pekerjaan fabrikasi"/>
+        </div>
+        <div class="field-grid">
+         <div class="field">
+          <label>
+           Penerima / Toko / Supplier
+          </label>
+          <input placeholder="Nama penerima atau pemasok"/>
+         </div>
+         <div class="field">
+          <label>
+           Metode Pembayaran
+          </label>
+          <select>
+           <option>
+            Transfer bank
+           </option>
+           <option>
+            Tunai
+           </option>
+           <option>
+            QRIS
+           </option>
+          </select>
+         </div>
+        </div>
+        <div class="field">
+         <label>
+          Bukti Transaksi (Opsional)
+         </label>
+         <label class="modal-upload">
+          <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 17v3h16v-3"/></svg>
+          <span>
+           <strong>
+            Unggah foto nota atau bukti pembayaran
+           </strong>
+           Format JPG, PNG atau PDF &middot; Maksimal 10 MB
+          </span>
+          <input accept="image/*,.pdf" type="file"/>
+         </label>
+        </div>
+        <div class="field">
+         <label>
+          Catatan Tambahan
+         </label>
+         <textarea placeholder="Catatan tambahan untuk transaksi ini..."></textarea>
+        </div>
+        <div class="modal-foot">
+         <span class="modal-footer-note">
+          * Kolom bertanda bintang wajib diisi.
+         </span>
+         <button class="btn" data-close-dialog="" type="button">
+          Batal
+         </button>
+         <button class="btn btn-primary">
+          Simpan Pengeluaran
+         </button>
+        </div>
+       </form>
+      </div>
+     </dialog>
+     <dialog class="detail-modal payment-modal" id="paymentDialog">
+      <div class="modal-head">
+       <div>
+        <span class="tiny-label">
+         RAB &amp; KEUANGAN / KW-024
+        </span>
+        <h2>
+         Rincian Pembayaran
+        </h2>
+        <p class="subtext">
+         Riwayat pembayaran dan status tagihan proyek.
+        </p>
+       </div>
+       <button aria-label="Tutup" class="close-button" data-close-dialog="">
+        &times;
+       </button>
+      </div>
+      <div class="modal-body">
+       <div class="payment-project-banner">
+        <span class="modal-title-icon"><svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+        <div>
+         <b>
+          Pagar Besi Hollow 4x4 Minimalis
+         </b>
+         <small>
+          PT. Indah Jaya &middot; Proyek #KW-024 &middot; Malang
+         </small>
+        </div>
+        <span class="badge badge-green">
+         RAB Disetujui
+        </span>
+       </div>
+       <div class="payment-summary-cards">
+        <article>
+         <small>
+          TOTAL RAB DISETUJUI
+         </small>
+         <strong>
+          Rp11.358.600
+         </strong>
+         <em>
+          Nilai akhir anggaran proyek
+         </em>
+        </article>
+        <article>
+         <small>
+          <svg class="ui-icon ui-icon-small" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg> &nbsp;DP SUDAH DITERIMA
+         </small>
+         <strong class="green-text">
+          Rp5.679.300
+         </strong>
+         <em>
+          Dibayar 10 November 2026
+         </em>
+        </article>
+        <article>
+         <small>
+          <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg> &nbsp;SISA PEMBAYARAN
+         </small>
+         <strong>
+          Rp5.679.300
+         </strong>
+         <em>
+          Jatuh tempo 30 November 2026
+         </em>
+        </article>
+       </div>
+       <section class="card payment-progress-box">
+        <div class="section-head">
+         <b>
+          Progres Pembayaran
+         </b>
+         <strong class="green-text">
+          50%
+         </strong>
+        </div>
+        <div class="progress-line">
+         <span class="fill-50">
+         </span>
+        </div>
+        <div class="detail-line">
+         <span>
+          1 dari 2 tahap pembayaran telah diterima
+         </span>
+         <span>
+          50% belum dibayar
+         </span>
+        </div>
+       </section>
+       <div class="section-head">
+        <h3 class="modal-section-title">
+         Riwayat Pembayaran
+        </h3>
+        <span class="modal-helper">
+         2 tahap pembayaran
+        </span>
+       </div>
+       <div class="modal-table">
+        <table>
+         <thead>
+          <tr>
+           <th>
+            Tahap
+           </th>
+           <th>
+            Tanggal
+           </th>
+           <th>
+            Metode
+           </th>
+           <th>
+            Nominal
+           </th>
+           <th>
+            Status
+           </th>
+          </tr>
+         </thead>
+         <tbody>
+          <tr>
+           <td>
+            <b>
+             Down Payment (50%)
+            </b>
+            <small>
+             DP &middot; Pembayaran awal
+            </small>
+           </td>
+           <td>
+            10 Nov 2026
+           </td>
+           <td>
+            Transfer bank
+           </td>
+           <td>
+            <b>
+             Rp5.679.300
+            </b>
+           </td>
+           <td>
+            <span class="badge badge-green">
+             Diterima
+            </span>
+           </td>
+          </tr>
+          <tr>
+           <td>
+            <b>
+             Pelunasan (50%)
+            </b>
+            <small>
+             Termin akhir
+            </small>
+           </td>
+           <td>
+            30 Nov 2026
+           </td>
+           <td class="muted">
+            Belum ada
+           </td>
+           <td>
+            <b>
+             Rp5.679.300
+            </b>
+           </td>
+           <td>
+            <span class="badge badge-orange">
+             Menunggu
+            </span>
+           </td>
+          </tr>
+         </tbody>
+        </table>
+       </div>
+       <div class="payment-bottom-grid">
+        <section class="card modal-inner-card">
+         <h3>
+          Bukti Pembayaran
+         </h3>
+         <div class="document-row">
+          <svg class="ui-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/><path d="M14 2.5v6h6M8 13h8M8 17h8"/></svg> &nbsp; Bukti_DP_KW024.pdf
+          <small>
+           Unduh Bukti <svg class="ui-icon ui-icon-small" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19v2h16v-2"/></svg>
+          </small>
+         </div>
+         <p class="modal-helper">
+          Diunggah 10 November 2026 &middot; 245 KB
+         </p>
+        </section>
+        <section class="card modal-inner-card payment-reminder">
+         <h3>
+          ! &nbsp;Pengingat Pelunasan
+         </h3>
+         <p class="modal-helper">
+          Pelunasan dijadwalkan pada
+         </p>
+         <b>
+          30 November 2026
+         </b>
+         <p class="modal-helper">
+          Belum tercatat sebagai pembayaran
+         </p>
+        </section>
+       </div>
+      </div>
+      <div class="modal-foot">
+       <span class="modal-footer-note">
+        Data pembayaran berdasarkan catatan transaksi proyek.
+       </span>
+       <button class="btn" data-close-dialog="">
+        Tutup
+       </button>
+       <button class="btn btn-primary" data-record-payment="">
+        Catat Pembayaran +
+       </button>
+      </div>
+     </dialog>
+    </main>
+   </div>
+  </div>
+  <div aria-live="polite" class="toast" role="status">
+  </div>
+  <script src="../assets/js/global.js">
+  </script>
+  <script src="rab-keuangan.js">
+  </script>
+ </body>
+</html>

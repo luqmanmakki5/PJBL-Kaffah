@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f4f6fb" name="theme-color"/>
+  <title>Pengaturan Akun | Kaffah Welding</title>
+  <link href="../assets/css/global.css" rel="stylesheet"/>
+  <link href="pengaturan-akun.css" rel="stylesheet"/>
+</head>
+
+<body data-page="pengaturan-akun">
+  <div class="app-shell">
+    <aside aria-label="Navigasi utama" class="sidebar">
+      <a aria-label="Kaffah Welding Dashboard" class="brand" href="../dashboard/dashboard.html">
+        <img alt="Kaffah Welding" src="../assets/logo.png"/>
+      </a>
+
+      <div class="nav-label">
+        MENU UTAMA
+      </div>
+
+      <nav class="main-nav">
+        <a class="nav-link" href="../dashboard/dashboard.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="1.15"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.15"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.15"/>
+              <rect x="14" y="14" width="7" height="7" rx="1.15"/>
+            </svg>
+          </span>
+          <span>Dashboard</span>
+        </a>
+
+        <a class="nav-link" href="../progres-proyek/progres-proyek.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 20.5V14h4.3v6.5M9.8 20.5V10h4.3v10.5M16.5 20.5V5h4.3v15.5"/>
+              <path d="m3 9 6.1-3.8 4.1 1.1L21 2.8"/>
+            </svg>
+          </span>
+          <span>Progres Proyek</span>
+        </a>
+
+        <a class="nav-link" href="../alokasi-welder/alokasi-welder.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/>
+              <circle cx="9.5" cy="7" r="4"/>
+              <path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </span>
+          <span>Alokasi Welder &amp; Tag</span>
+        </a>
+
+        <a class="nav-link" href="../qc-inspeksi/qc-inspeksi.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+              <path d="m8.7 12.2 2.2 2.2 4.5-4.7"/>
+            </svg>
+          </span>
+          <span>QC &amp; Inspeksi</span>
+        </a>
+
+        <a class="nav-link" href="../rab-keuangan/rab-keuangan.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="3" y="4.5" width="18" height="15" rx="1.8"/>
+              <path d="M3 8.5h18"/>
+              <path d="M15.1 13.2h5.2v4h-5.2a2 2 0 0 1 0-4Z"/>
+              <path d="M7 6.4h.01"/>
+            </svg>
+          </span>
+          <span>RAB &amp; Keuangan</span>
+        </a>
+
+        <a class="nav-link" href="../arsip-laporan/arsip-laporan.html">
+          <span class="nav-icon">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/>
+              <path d="M14 2.5v6h6M8 13h8M8 17h8"/>
+            </svg>
+          </span>
+          <span>Arsip &amp; Laporan</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-spacer"></div>
+
+      <a aria-current="page" class="sidebar-user active" href="pengaturan-akun.html">
+        <span class="user-photo">
+          <img alt="" src="../assets/avatar.jpg"/>
+        </span>
+        <span>
+          <span class="user-name">Budi Santoso</span>
+          <span class="user-role">Manajer Proyek</span>
+        </span>
+        <span class="user-caret" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </span>
+      </a>
+
+      <a href="../../kaffah-auth/auth.html" class="logout-button">
+        <span aria-hidden="true" class="logout-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 3H5.5A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21H10"/>
+            <path d="M13 8l5 4-5 4M18 12H8"/>
+          </svg>
+        </span>
+        Logout
+      </a>
+    </aside>
+
+    <div class="mobile-backdrop"></div>
+
+    <div class="main-area">
+      <header class="topbar">
+        <button aria-label="Buka menu" class="icon-button" data-menu-toggle="" type="button">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+
+        <div class="top-actions">
+          <div class="notification-area">
+            <button aria-controls="notificationPopover" aria-expanded="false" aria-label="Buka notifikasi" class="icon-button notification-link" data-notification-toggle="" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"/>
+                <path d="M10 21h4"/>
+              </svg>
+              <span class="notification-dot"></span>
+            </button>
+
+            <section aria-label="Notifikasi terbaru" class="notification-popover" data-notification-popover="" hidden="" id="notificationPopover">
+              <div class="notification-popover-head">
+                <h2>Notifikasi</h2>
+                <span class="notification-unread-count">3 baru</span>
+              </div>
+
+              <p class="notification-date">
+                HARI INI &middot; 21 NOVEMBER 2026
+              </p>
+
+              <a class="notification-preview preview-orange" href="../qc-inspeksi/qc-inspeksi.html">
+                <span class="preview-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 21 19H3Z"/><path d="M12 9v4M12 16h.01"/></svg></span>
+                <span>
+                  <b>Hasil QC perlu perbaikan</b>
+                  <small>
+                    Rangka Kanopi Baja WF 150 memerlukan tindak lanjut pada hasil pemeriksaan las.
+                  </small>
+                  <em>09.42 &middot; QC &amp; Inspeksi</em>
+                </span>
+              </a>
+
+              <a class="notification-preview preview-blue" href="../progres-proyek/progres-proyek.html">
+                <span class="preview-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></span>
+                <span>
+                  <b>Progres proyek diperbarui</b>
+                  <small>
+                    Pagar Besi Hollow 4x4 Minimalis berubah dari 75% menjadi 92%.
+                  </small>
+                  <em>09.15 &middot; Progres Proyek</em>
+                </span>
+              </a>
+
+              <a class="notification-preview" href="../alokasi-welder/alokasi-welder.html">
+                <span class="preview-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+                <span>
+                  <b>Penugasan tim berhasil dibuat</b>
+                  <small>
+                    Tim A ditugaskan untuk proyek Railing Tangga Spiral Stainless.
+                  </small>
+                  <em>08.40 &middot; Alokasi Welder &amp; Tag</em>
+                </span>
+              </a>
+
+              <p class="notification-date yesterday">
+                KEMARIN
+              </p>
+
+              <a class="notification-preview compact-preview" href="../rab-keuangan/rab-keuangan.html">
+                <span class="preview-icon preview-green"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+                <span>
+                  <b>Pembayaran DP telah dicatat</b>
+                  <em>15.30 &middot; RAB &amp; Keuangan</em>
+                </span>
+              </a>
+
+              <a class="notification-view-all" href="../notifikasi/notifikasi.html">
+                Lihat Semua Notifikasi
+              </a>
+            </section>
+          </div>
+
+          <a aria-label="Buka Pengaturan Akun" class="top-avatar" href="pengaturan-akun.html" aria-current="page">B</a>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <div class="page-heading">
+          <div>
+            <h1>Pengaturan Akun</h1>
+            <p>
+              Kelola informasi profil, keamanan akun, dan notifikasi Kaffah Welding.
+            </p>
+          </div>
+          <button class="btn btn-primary" id="saveAccount" type="button">
+            <svg class="profile-action-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+            Simpan Perubahan
+          </button>
+        </div>
+
+        <section class="card profile-card">
+          <div class="section-head">
+            <div>
+              <h2 class="card-title">Informasi Profil</h2>
+              <p class="subtext">
+                Informasi identitas akun yang digunakan dalam pengelolaan proyek.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-layout">
+            <div class="profile-identity">
+              <div class="profile-avatar">
+                <svg aria-hidden="true" viewBox="0 0 90 90">
+                  <circle cx="45" cy="27" r="17">
+                  </circle>
+                  <path d="M9 82c2-24 15-35 36-35s34 11 36 35">
+                  </path>
+                </svg>
+                <button aria-label="Ubah foto profil" id="changePhoto" type="button">
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h3l1.5-2h7L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg>
+                </button>
+              </div>
+              <b>Budi Santoso</b>
+              <small>Manajer Proyek</small>
+              <span class="badge badge-green">
+                <span class="status-indicator" aria-hidden="true"></span> Akun Aktif
+              </span>
+            </div>
+
+            <form class="profile-fields" id="profileForm" novalidate="">
+              <div class="field">
+                <label for="profileName">Nama Lengkap</label>
+                <input id="profileName" name="name" autocomplete="name" required="" value="Budi Santoso"/>
+              </div>
+
+              <div class="field">
+                <label for="profileUsername">Username</label>
+                <input id="profileUsername" name="username" autocomplete="username" required="" value="budi.santoso"/>
+              </div>
+
+              <div class="field">
+                <label for="profileEmail">Email</label>
+                <input id="profileEmail" name="email" autocomplete="email" required="" type="email" value="budi.santoso@kaffahwelding.id"/>
+              </div>
+
+              <div class="field">
+                <label for="profilePhone">Nomor Telepon</label>
+                <input id="profilePhone" name="phone" autocomplete="tel" type="tel" value="+62 812-3456-7890"/>
+              </div>
+
+              <small class="subtext">
+                Jabatan: Manajer Proyek
+              </small>
+              <small class="subtext">
+                Lokasi kerja: Malang, Jawa Timur
+              </small>
+            </form>
+          </div>
+        </section>
+
+        <div class="settings-grid">
+          <section class="card security-card">
+            <h2 class="card-title">Keamanan Akun</h2>
+            <p class="subtext">
+              Kelola akses dan lindungi akun Anda.
+            </p>
+
+            <div class="security-row">
+              <span class="icon-box"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg></span>
+              <div>
+                <b>Kata Sandi</b>
+                <small>
+                  Terakhir diubah lebih dari 90 hari lalu.
+                </small>
+              </div>
+              <button class="btn btn-small" data-open-dialog="passwordDialog">
+                Ubah Kata Sandi
+              </button>
+            </div>
+
+            <div class="security-row">
+              <span class="icon-box green"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+              <div>
+                <b>Verifikasi Email</b>
+                <small>
+                  Email akun sudah berhasil diverifikasi.
+                </small>
+              </div>
+              <span class="badge badge-green">
+                Terverifikasi <svg class="badge-check-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+              </span>
+            </div>
+
+            <div class="security-row">
+              <span class="icon-box"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 18h4"/></svg></span>
+              <div>
+                <b>Nomor Telepon</b>
+                <small>
+                  Nomor telepon terhubung ke akun.
+                </small>
+              </div>
+              <span class="badge badge-green">
+                Terverifikasi <svg class="badge-check-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+              </span>
+            </div>
+
+            <div class="security-row">
+              <span class="icon-box"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+              <div>
+                <b>Login Terakhir</b>
+                <small>
+                  Chrome &middot; Windows &middot; Malang
+                </small>
+              </div>
+              <b class="last-login">
+                21 Nov 2026, 21:15
+              </b>
+            </div>
+
+            <div class="security-tip">
+              <b><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg>Tips keamanan</b>
+              <small>
+                Gunakan kata sandi unik dan jangan bagikan kode verifikasi kepada siapa pun.
+              </small>
+            </div>
+          </section>
+
+          <section class="card preferences-card">
+            <h2 class="card-title">Notifikasi</h2>
+            <p class="subtext">
+              Pilih pemberitahuan aktivitas yang ingin Anda terima.
+            </p>
+
+            <div class="notification-setting main-setting">
+              <span class="icon-box"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z"/><path d="M10 21h4"/></svg></span>
+              <div>
+                <b>Notifikasi Aplikasi</b>
+                <small>
+                  Pemberitahuan ditampilkan di dalam sistem Kaffah.
+                </small>
+              </div>
+              <button aria-label="Aktifkan notifikasi aplikasi" aria-pressed="true" class="toggle" data-toggle="" type="button">
+              </button>
+            </div>
+
+            <span class="tiny-label">
+              JENIS PEMBERITAHUAN
+            </span>
+
+            <div class="notification-setting">
+              <span class="icon-box orange"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 17 6-6 4 3 8-9M14 5h7v7"/></svg></span>
+              <div>
+                <b>Progres Proyek</b>
+                <small>
+                  Perubahan tahapan dan pembaruan progres pekerjaan.
+                </small>
+              </div>
+              <button aria-label="Notifikasi progres proyek" aria-pressed="true" class="toggle" data-toggle="" type="button">
+              </button>
+            </div>
+
+            <div class="notification-setting">
+              <span class="icon-box green"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span>
+              <div>
+                <b>QC &amp; Inspeksi</b>
+                <small>
+                  Hasil pemeriksaan, temuan, dan inspeksi ulang.
+                </small>
+              </div>
+              <button aria-label="Notifikasi QC" aria-pressed="true" class="toggle" data-toggle="" type="button">
+              </button>
+            </div>
+
+            <div class="notification-setting">
+              <span class="icon-box"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M17 4a3 3 0 0 1 0 6M18 14a4 4 0 0 1 3 4v2"/></svg></span>
+              <div>
+                <b>Alokasi Welder</b>
+                <small>
+                  Penugasan baru atau perubahan anggota tim.
+                </small>
+              </div>
+              <button aria-label="Notifikasi alokasi welder" aria-pressed="true" class="toggle" data-toggle="" type="button">
+              </button>
+            </div>
+
+            <div class="notification-setting">
+              <span class="icon-box"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 15h4"/></svg></span>
+              <div>
+                <b>RAB &amp; Keuangan</b>
+                <small>
+                  Persetujuan RAB, pembayaran, dan pengeluaran.
+                </small>
+              </div>
+              <button aria-label="Notifikasi RAB dan keuangan" aria-pressed="true" class="toggle" data-toggle="" type="button">
+              </button>
+            </div>
+
+            <div class="settings-note">
+              Pengaturan ini mengatur notifikasi di dalam aplikasi.
+            </div>
+          </section>
+        </div>
+
+        <dialog id="passwordDialog">
+          <div class="modal-head">
+            <div>
+              <h2>Ubah Kata Sandi</h2>
+              <p class="subtext">
+                Gunakan kombinasi kata sandi yang kuat.
+              </p>
+            </div>
+            <button aria-label="Tutup" class="close-button" data-close-dialog="" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+
+          <div class="modal-body">
+            <form class="modal-form" data-demo-form="" data-success="Kata sandi berhasil diperbarui." novalidate="">
+              <div class="field">
+                <label>Kata Sandi Saat Ini</label>
+                <input autocomplete="current-password" required="" type="password"/>
+              </div>
+
+              <div class="field">
+                <label>Kata Sandi Baru</label>
+                <input autocomplete="new-password" minlength="8" required="" type="password"/>
+              </div>
+
+              <div class="field">
+                <label>Konfirmasi Kata Sandi Baru</label>
+                <input autocomplete="new-password" minlength="8" required="" type="password"/>
+              </div>
+
+              <div class="modal-foot">
+                <button class="btn" data-close-dialog="" type="button">
+                  Batal
+                </button>
+                <button class="btn btn-primary">
+                  Simpan Kata Sandi
+                </button>
+              </div>
+            </form>
+          </div>
+        </dialog>
+      </main>
+    </div>
+  </div>
+
+  <div aria-live="polite" class="toast" role="status"></div>
+  <script src="../assets/js/global.js">
+  </script>
+  <script src="pengaturan-akun.js">
+  </script>
+</body>
+</html>
