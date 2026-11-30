@@ -42,7 +42,7 @@ function saveAccounts() {
 }
 
 const DASHBOARD_ROUTES = {
-  manager: encodeURI('../Dashboard Admin/dashboard/dashboard.html'),
+  manager: encodeURI('../Dashboard Admin 1/dashboard/dashboard.html'),
   client: encodeURI('../Dashboard Klien/dashboard/dashboard.html')
 };
 

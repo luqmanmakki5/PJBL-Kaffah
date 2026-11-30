@@ -2114,8 +2114,6 @@ button {
   }
 }
 
-/* Payment steps and matching outline icons from the supplied reference. */
-
 .payment-steps {
   display: grid;
   grid-template-columns: minmax(0,1fr) 1px minmax(0,1fr);
@@ -2265,8 +2263,6 @@ button {
   }
 }
 
-/* Tahapan proyek: label dan status saja, tanpa titik dekoratif. */
-
 .stage-progress {
   display: grid;
   grid-template-columns: repeat(4,minmax(0,1fr));
@@ -2353,7 +2349,6 @@ button {
   }
 }
 
-/* Semantic outline icons: the same stroke style is used across all client pages. */
 
 .icon-svg {
   width: 20px;
