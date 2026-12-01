@@ -2439,3 +2439,111 @@ button {
   display: inline-block;
   vertical-align: -2px;
 }
+
+/* Dashboard klien: hero dan panel mengikuti ritme ringkas dashboard admin. */
+.hero {
+  min-height: 198px;
+  margin-bottom: 13px;
+  padding: 26px 32px;
+  border-radius: 0 0 14px 14px;
+  background-size: auto 128%;
+}
+
+.hero-content {
+  max-width: 430px;
+}
+
+.hero-content .welcome {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  max-width: 390px;
+  font-size: 39px;
+  margin-bottom: 9px;
+}
+
+.hero p {
+  max-width: 390px;
+  font-size: 14px;
+  margin-bottom: 11px;
+}
+
+.hero .btn {
+  height: 38px;
+  padding-inline: 19px;
+}
+
+.project-progress-card {
+  grid-template-columns: 165px minmax(0,1fr);
+  gap: 15px;
+}
+
+.project-photo {
+  height: 132px;
+}
+
+.steps-inline {
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.activity-list {
+  gap: 10px;
+}
+
+.photo-grid {
+  gap: 10px;
+}
+
+.photo-card img {
+  height: 108px;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    min-height: 188px;
+    margin-bottom: 12px;
+    padding: 23px 24px;
+    border-radius: 0 0 12px 12px;
+    background-size: auto 118%;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    min-height: 180px;
+    padding: 22px 18px;
+    background-size: auto 108%;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .project-progress-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .project-photo {
+    height: 150px;
+  }
+
+  .photo-grid {
+    gap: 8px;
+  }
+
+  .photo-card img {
+    height: 88px;
+  }
+}
