@@ -45,11 +45,62 @@ document.getElementById('changeHistory')?.addEventListener('click',e=>  {
 );
 document.getElementById('sortProjects')?.addEventListener('change',()=>showToast('Urutan daftar proyek diperbarui.'));
 document.querySelector('.detail-card .icon-button')?.addEventListener('click',()=>showToast('Menu detail proyek: ubah informasi atau lihat riwayat.'));
-document.querySelector('[data-edit-project]')?.addEventListener('click', () =>  {
-  document.getElementById('detailProjectDialog')?.close();
-  document.getElementById('addProjectDialog')?.showModal();
-  showToast('Form proyek dibuka untuk pengeditan.');
+const editProjectButton = document.querySelector('[data-edit-project]');
+const detailProjectDialog = document.getElementById('detailProjectDialog');
+let detailEditMode = false;
+let detailEditFields = [];
+
+function setProjectEditMode(enabled) {
+  if (!detailProjectDialog || !editProjectButton) return;
+  detailEditMode = enabled;
+  detailEditFields = Array.from(detailProjectDialog.querySelectorAll('.detail-modal-title h2, .modal-info-grid b'));
+  detailEditFields.forEach(field => {
+    if (enabled) {
+      field.dataset.originalValue = field.textContent.trim();
+      field.contentEditable = 'true';
+      field.setAttribute('role', 'textbox');
+      field.classList.add('editable-project-field');
+    } else {
+      if (field.dataset.originalValue !== undefined) {
+        if (!field.dataset.savedValue) field.textContent = field.dataset.originalValue;
+        delete field.dataset.originalValue;
+        delete field.dataset.savedValue;
+      }
+      field.contentEditable = 'false';
+      field.removeAttribute('role');
+      field.classList.remove('editable-project-field');
+    }
+  });
+  editProjectButton.textContent = enabled ? 'Simpan Perubahan' : 'Edit Proyek';
+  editProjectButton.setAttribute('aria-pressed', String(enabled));
+  document.querySelector('[data-cancel-project-edit]')?.remove();
+  if (enabled) {
+    const cancel = document.createElement('button');
+    cancel.type = 'button';
+    cancel.className = 'btn btn-small';
+    cancel.dataset.cancelProjectEdit = '';
+    cancel.textContent = 'Batal';
+    cancel.addEventListener('click', () => setProjectEditMode(false));
+    editProjectButton.before(cancel);
+  }
+}
+
+editProjectButton?.addEventListener('click', () => {
+  if (!detailEditMode) {
+    setProjectEditMode(true);
+    return;
+  }
+  detailEditFields.forEach(field => {
+    field.textContent = field.textContent.trim();
+    field.dataset.savedValue = 'true';
+  });
+  const title = detailProjectDialog.querySelector('.detail-modal-title h2');
+  const summaryTitle = document.getElementById('detailTitle');
+  if (title && summaryTitle) summaryTitle.textContent = title.textContent;
+  setProjectEditMode(false);
+  showToast('Perubahan informasi proyek disimpan.');
 });
 document.querySelector('[data-detail-upload]')?.addEventListener('change', event =>  {
   if (event.target.files.length) showToast(`${event.target.files.length} foto dipilih untuk dokumentasi proyek.`);
 });
+

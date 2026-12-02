@@ -450,3 +450,18 @@ html,body {
   align-items: center;
   gap: 6px;
 }
+
+.editable-project-field {
+  display: inline-block;
+  min-width: 120px;
+  padding: 4px 7px;
+  border: 1px solid #d8e2ef;
+  border-radius: 6px;
+  background: #fffdfb;
+  outline: none;
+}
+
+.editable-project-field:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(255,91,18,.12);
+}
